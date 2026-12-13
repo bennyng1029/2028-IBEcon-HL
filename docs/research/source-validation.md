@@ -20,3 +20,13 @@ The IB's official [public sample-paper page](https://ibo.org/programmes/diploma-
 - The actual 2022 session had a temporary COVID adaptation: [IB's 2022 adaptation notice](https://www.ibo.org/contentassets/5895a05412144fe890312bad52b17044/may-and-november-2022-adapted-assessments.pdf), p. 1, says candidates chose one of two HL Paper 3 questions. Do not infer standard timing or choice from 2022 past papers without accounting for that adaptation.
 
 For later practice, obtain authorized specimen/past papers and markschemes through the school or IB and check session-specific rules. Produce original questions, data and scoring guidance; do not copy or closely paraphrase protected papers or claim that an original exercise is an official IB question. The open specimen observed here is sufficient to describe its own structure, but it does not establish distribution rights, current-session amendments, complete topic frequency, or the content of other past papers.
+
+## Units 3–4 alignment
+
+The [Unit 3–4 objective ledger](../four-unit-guide-ledger.md) uses the October 2022 revision's printed pages 35–53. An [accessible copy of that revision](https://studylib.net/doc/27163098/economics-guide) identifies first assessment 2024 and the October 2022 update in its front matter. Compare the course headings with the [IB HL subject brief](https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/hl-economics-en.pdf). The ledger distinguishes shared topics from HL extensions and identifies the chart or lesson section for each required skill. It also identifies the Unit 4 development strategy exercise that applies a prior model.
+
+## Release recheck
+
+All 31 lesson IDs and the four wholly HL-only topics match the October 2022 guide's syllabus outline. The [2027 IB economics examiner instructions](https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=3&doc=EX_instructions_2027_e&part=10) confirm the guide revision and shared Paper 2 scope. The IB now also publishes a [May 2025 shared SL/HL Paper 2 PDF](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides-documents/sl-and-hl-sample-exam-paper-2--economics.pdf). The availability of this paper updates the November observation above. The course uses original assessment exercises.
+
+Printed page 32 lists a simple oligopoly payoff matrix and the monopoly condition that average revenue exceeds marginal cost. Both are now illustrated in the 2.11 gallery. The prior 113-item Unit 1–2 inventory still identifies 12 summarized objectives. The [Unit 3–4 ledger](../four-unit-guide-ledger.md) documents 145 objectives at the required syllabus depth.

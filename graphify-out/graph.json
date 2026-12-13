@@ -9,8 +9,17 @@
       "source_file": "assets/js/content-ja.js",
       "source_location": "L1",
       "id": "assets_js_content_ja_js",
-      "community": 10,
+      "community": 12,
       "norm_label": "content-ja.js"
+    },
+    {
+      "label": "unit-2-supplement.js",
+      "file_type": "code",
+      "source_file": "assets/js/unit-2-supplement.js",
+      "source_location": "L1",
+      "id": "assets_js_unit_2_supplement_js",
+      "community": 13,
+      "norm_label": "unit-2-supplement.js"
     },
     {
       "label": "content-ko.js",
@@ -18,7 +27,7 @@
       "source_file": "assets/js/content-ko.js",
       "source_location": "L1",
       "id": "assets_js_content_ko_js",
-      "community": 11,
+      "community": 14,
       "norm_label": "content-ko.js"
     },
     {
@@ -45,7 +54,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L22",
       "id": "js_models_curve",
-      "community": 7,
+      "community": 0,
       "norm_label": "curve()"
     },
     {
@@ -54,7 +63,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L23",
       "id": "js_models_point",
-      "community": 9,
+      "community": 0,
       "norm_label": "point()"
     },
     {
@@ -81,7 +90,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L70",
       "id": "js_models_line",
-      "community": 7,
+      "community": 0,
       "norm_label": "line()"
     },
     {
@@ -90,7 +99,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L72",
       "id": "js_models_guide",
-      "community": 9,
+      "community": 0,
       "norm_label": "guide()"
     },
     {
@@ -108,7 +117,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L74",
       "id": "js_models_region",
-      "community": 7,
+      "community": 0,
       "norm_label": "region()"
     },
     {
@@ -117,7 +126,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L75",
       "id": "js_models_read",
-      "community": 9,
+      "community": 0,
       "norm_label": "read()"
     },
     {
@@ -126,7 +135,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L76",
       "id": "js_models_market",
-      "community": 7,
+      "community": 0,
       "norm_label": "market()"
     },
     {
@@ -135,7 +144,7 @@
       "source_file": "assets/js/models.js",
       "source_location": "L77",
       "id": "js_models_rect",
-      "community": 7,
+      "community": 0,
       "norm_label": "rect()"
     },
     {
@@ -198,7 +207,7 @@
       "source_file": "assets/js/ui.js",
       "source_location": "L1",
       "id": "assets_js_ui_js",
-      "community": 12,
+      "community": 15,
       "norm_label": "ui.js"
     },
     {
@@ -207,7 +216,7 @@
       "source_file": "assets/js/content-zh-hant-hk.js",
       "source_location": "L1",
       "id": "assets_js_content_zh_hant_hk_js",
-      "community": 13,
+      "community": 16,
       "norm_label": "content-zh-hant-hk.js"
     },
     {
@@ -216,8 +225,242 @@
       "source_file": "assets/js/content-en.js",
       "source_location": "L1",
       "id": "assets_js_content_en_js",
-      "community": 14,
+      "community": 17,
       "norm_label": "content-en.js"
+    },
+    {
+      "label": "unit-3.js",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L1",
+      "id": "assets_js_unit_3_js",
+      "community": 2,
+      "norm_label": "unit-3.js"
+    },
+    {
+      "label": "language()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L5",
+      "id": "js_unit_3_language",
+      "community": 2,
+      "norm_label": "language()"
+    },
+    {
+      "label": "section()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L6",
+      "id": "js_unit_3_section",
+      "community": 2,
+      "norm_label": "section()"
+    },
+    {
+      "label": "addLesson()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L17",
+      "id": "js_unit_3_addlesson",
+      "community": 2,
+      "norm_label": "addlesson()"
+    },
+    {
+      "label": "evidenceText()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L63",
+      "id": "js_unit_3_evidencetext",
+      "community": 2,
+      "norm_label": "evidencetext()"
+    },
+    {
+      "label": "figure()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L93",
+      "id": "js_unit_3_figure",
+      "community": 2,
+      "norm_label": "figure()"
+    },
+    {
+      "label": "demandChange()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L130",
+      "id": "js_unit_3_demandchange",
+      "community": 2,
+      "norm_label": "demandchange()"
+    },
+    {
+      "label": "supplyChange()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L137",
+      "id": "js_unit_3_supplychange",
+      "community": 2,
+      "norm_label": "supplychange()"
+    },
+    {
+      "label": "gap()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L247",
+      "id": "js_unit_3_gap",
+      "community": 2,
+      "norm_label": "gap()"
+    },
+    {
+      "label": "closingGap()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L543",
+      "id": "js_unit_3_closinggap",
+      "community": 2,
+      "norm_label": "closinggap()"
+    },
+    {
+      "label": "keynesianFiscal()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L550",
+      "id": "js_unit_3_keynesianfiscal",
+      "community": 2,
+      "norm_label": "keynesianfiscal()"
+    },
+    {
+      "label": "challenge-translations.js",
+      "file_type": "code",
+      "source_file": "assets/js/challenge-translations.js",
+      "source_location": "L1",
+      "id": "assets_js_challenge_translations_js",
+      "community": 10,
+      "norm_label": "challenge-translations.js"
+    },
+    {
+      "label": "challenge()",
+      "file_type": "code",
+      "source_file": "assets/js/challenge-translations.js",
+      "source_location": "L7",
+      "id": "js_challenge_translations_challenge",
+      "community": 10,
+      "norm_label": "challenge()"
+    },
+    {
+      "label": "unit-4.js",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L1",
+      "id": "assets_js_unit_4_js",
+      "community": 1,
+      "norm_label": "unit-4.js"
+    },
+    {
+      "label": "topic()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L9",
+      "id": "js_unit_4_topic",
+      "community": 1,
+      "norm_label": "topic()"
+    },
+    {
+      "label": "read()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L278",
+      "id": "js_unit_4_read",
+      "community": 1,
+      "norm_label": "read()"
+    },
+    {
+      "label": "line()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L279",
+      "id": "js_unit_4_line",
+      "community": 1,
+      "norm_label": "line()"
+    },
+    {
+      "label": "point()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L280",
+      "id": "js_unit_4_point",
+      "community": 1,
+      "norm_label": "point()"
+    },
+    {
+      "label": "panel()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L281",
+      "id": "js_unit_4_panel",
+      "community": 1,
+      "norm_label": "panel()"
+    },
+    {
+      "label": "visual()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L284",
+      "id": "js_unit_4_visual",
+      "community": 1,
+      "norm_label": "visual()"
+    },
+    {
+      "label": "projections()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L292",
+      "id": "js_unit_4_projections",
+      "community": 1,
+      "norm_label": "projections()"
+    },
+    {
+      "label": "tradeGraph()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L295",
+      "id": "js_unit_4_tradegraph",
+      "community": 1,
+      "norm_label": "tradegraph()"
+    },
+    {
+      "label": "currencyGraph()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L381",
+      "id": "js_unit_4_currencygraph",
+      "community": 1,
+      "norm_label": "currencygraph()"
+    },
+    {
+      "label": "practice()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L528",
+      "id": "js_unit_4_practice",
+      "community": 1,
+      "norm_label": "practice()"
+    },
+    {
+      "label": "limitationFor()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L660",
+      "id": "js_unit_4_limitationfor",
+      "community": 1,
+      "norm_label": "limitationfor()"
+    },
+    {
+      "label": "copyLesson()",
+      "file_type": "code",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L663",
+      "id": "js_unit_4_copylesson",
+      "community": 1,
+      "norm_label": "copylesson()"
     },
     {
       "label": "app.js",
@@ -225,32 +468,32 @@
       "source_file": "assets/js/app.js",
       "source_location": "L1",
       "id": "assets_js_app_js",
-      "community": 2,
+      "community": 6,
       "norm_label": "app.js"
     },
     {
       "label": "$()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L6",
+      "source_location": "L7",
       "id": "js_app",
-      "community": 2,
+      "community": 11,
       "norm_label": "$()"
     },
     {
       "label": "node()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L7",
+      "source_location": "L8",
       "id": "js_app_node",
-      "community": 2,
+      "community": 3,
       "norm_label": "node()"
     },
     {
       "label": "t()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L8",
+      "source_location": "L9",
       "id": "js_app_t",
       "community": 5,
       "norm_label": "t()"
@@ -259,25 +502,25 @@
       "label": "label()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L9",
+      "source_location": "L10",
       "id": "js_app_label",
-      "community": 8,
+      "community": 5,
       "norm_label": "label()"
     },
     {
       "label": "link()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L10",
+      "source_location": "L11",
       "id": "js_app_link",
-      "community": 2,
+      "community": 3,
       "norm_label": "link()"
     },
     {
       "label": "add()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L11",
+      "source_location": "L12",
       "id": "js_app_add",
       "community": 3,
       "norm_label": "add()"
@@ -286,79 +529,79 @@
       "label": "button()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L12",
+      "source_location": "L13",
       "id": "js_app_button",
-      "community": 8,
+      "community": 3,
       "norm_label": "button()"
     },
     {
       "label": "save()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L13",
+      "source_location": "L14",
       "id": "js_app_save",
-      "community": 2,
+      "community": 6,
       "norm_label": "save()"
     },
     {
       "label": "overlay()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L14",
+      "source_location": "L15",
       "id": "js_app_overlay",
-      "community": 5,
+      "community": 9,
       "norm_label": "overlay()"
     },
     {
       "label": "lesson()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L15",
+      "source_location": "L16",
       "id": "js_app_lesson",
-      "community": 5,
+      "community": 9,
       "norm_label": "lesson()"
     },
     {
       "label": "shell()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L17",
+      "source_location": "L18",
       "id": "js_app_shell",
-      "community": 2,
+      "community": 11,
       "norm_label": "shell()"
     },
     {
       "label": "unitName()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L18",
+      "source_location": "L19",
       "id": "js_app_unitname",
-      "community": 5,
+      "community": 9,
       "norm_label": "unitname()"
     },
     {
       "label": "lessonCard()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L19",
+      "source_location": "L20",
       "id": "js_app_lessoncard",
-      "community": 2,
+      "community": 3,
       "norm_label": "lessoncard()"
     },
     {
       "label": "map()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L20",
+      "source_location": "L21",
       "id": "js_app_map",
-      "community": 5,
+      "community": 9,
       "norm_label": "map()"
     },
     {
       "label": "progress()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L21",
+      "source_location": "L22",
       "id": "js_app_progress",
       "community": 3,
       "norm_label": "progress()"
@@ -367,7 +610,7 @@
       "label": "home()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L22",
+      "source_location": "L23",
       "id": "js_app_home",
       "community": 3,
       "norm_label": "home()"
@@ -376,7 +619,7 @@
       "label": "search()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L23",
+      "source_location": "L24",
       "id": "js_app_search",
       "community": 3,
       "norm_label": "search()"
@@ -385,7 +628,7 @@
       "label": "glossary()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L24",
+      "source_location": "L25",
       "id": "js_app_glossary",
       "community": 3,
       "norm_label": "glossary()"
@@ -394,7 +637,7 @@
       "label": "coverage()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L25",
+      "source_location": "L26",
       "id": "js_app_coverage",
       "community": 3,
       "norm_label": "coverage()"
@@ -403,52 +646,97 @@
       "label": "svgGraph()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L26",
+      "source_location": "L43",
       "id": "js_app_svggraph",
-      "community": 5,
+      "community": 6,
       "norm_label": "svggraph()"
     },
     {
       "label": "guidedStudio()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L84",
+      "source_location": "L102",
       "id": "js_app_guidedstudio",
-      "community": 2,
+      "community": 5,
       "norm_label": "guidedstudio()"
     },
     {
       "label": "model()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L111",
+      "source_location": "L129",
       "id": "js_app_model",
-      "community": 8,
+      "community": 5,
       "norm_label": "model()"
+    },
+    {
+      "label": "staticPlot()",
+      "file_type": "code",
+      "source_file": "assets/js/app.js",
+      "source_location": "L135",
+      "id": "js_app_staticplot",
+      "community": 6,
+      "norm_label": "staticplot()"
+    },
+    {
+      "label": "lessonVisual()",
+      "file_type": "code",
+      "source_file": "assets/js/app.js",
+      "source_location": "L138",
+      "id": "js_app_lessonvisual",
+      "community": 6,
+      "norm_label": "lessonvisual()"
+    },
+    {
+      "label": "workedExample()",
+      "file_type": "code",
+      "source_file": "assets/js/app.js",
+      "source_location": "L158",
+      "id": "js_app_workedexample",
+      "community": 5,
+      "norm_label": "workedexample()"
+    },
+    {
+      "label": "writtenChallenge()",
+      "file_type": "code",
+      "source_file": "assets/js/app.js",
+      "source_location": "L164",
+      "id": "js_app_writtenchallenge",
+      "community": 5,
+      "norm_label": "writtenchallenge()"
     },
     {
       "label": "lessonPage()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L114",
+      "source_location": "L194",
       "id": "js_app_lessonpage",
-      "community": 8,
+      "community": 5,
       "norm_label": "lessonpage()"
+    },
+    {
+      "label": "routeTarget()",
+      "file_type": "code",
+      "source_file": "assets/js/app.js",
+      "source_location": "L235",
+      "id": "js_app_routetarget",
+      "community": 6,
+      "norm_label": "routetarget()"
     },
     {
       "label": "routeFocus()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L115",
+      "source_location": "L243",
       "id": "js_app_routefocus",
-      "community": 2,
+      "community": 6,
       "norm_label": "routefocus()"
     },
     {
       "label": "render()",
       "file_type": "code",
       "source_file": "assets/js/app.js",
-      "source_location": "L116",
+      "source_location": "L249",
       "id": "js_app_render",
       "community": 3,
       "norm_label": "render()"
@@ -459,7 +747,7 @@
       "source_file": "tests/ui.test.js",
       "source_location": "L1",
       "id": "tests_ui_test_js",
-      "community": 15,
+      "community": 18,
       "norm_label": "ui.test.js"
     },
     {
@@ -468,61 +756,61 @@
       "source_file": "tests/browser-check.js",
       "source_location": "L1",
       "id": "tests_browser_check_js",
-      "community": 4,
+      "community": 7,
       "norm_label": "browser-check.js"
     },
     {
       "label": "send()",
       "file_type": "code",
       "source_file": "tests/browser-check.js",
-      "source_location": "L3",
+      "source_location": "L4",
       "id": "tests_browser_check_send",
-      "community": 4,
+      "community": 7,
       "norm_label": "send()"
     },
     {
       "label": "ev()",
       "file_type": "code",
       "source_file": "tests/browser-check.js",
-      "source_location": "L3",
+      "source_location": "L4",
       "id": "tests_browser_check_ev",
-      "community": 4,
+      "community": 7,
       "norm_label": "ev()"
     },
     {
       "label": "wait()",
       "file_type": "code",
       "source_file": "tests/browser-check.js",
-      "source_location": "L3",
+      "source_location": "L4",
       "id": "tests_browser_check_wait",
-      "community": 4,
+      "community": 7,
       "norm_label": "wait()"
     },
     {
       "label": "nav()",
       "file_type": "code",
       "source_file": "tests/browser-check.js",
-      "source_location": "L3",
+      "source_location": "L4",
       "id": "tests_browser_check_nav",
-      "community": 4,
+      "community": 7,
       "norm_label": "nav()"
     },
     {
       "label": "key()",
       "file_type": "code",
       "source_file": "tests/browser-check.js",
-      "source_location": "L94",
+      "source_location": "L97",
       "id": "tests_browser_check_key",
-      "community": 4,
+      "community": 7,
       "norm_label": "key()"
     },
     {
       "label": "tabTo()",
       "file_type": "code",
       "source_file": "tests/browser-check.js",
-      "source_location": "L96",
+      "source_location": "L99",
       "id": "tests_browser_check_tabto",
-      "community": 4,
+      "community": 7,
       "norm_label": "tabto()"
     },
     {
@@ -531,52 +819,52 @@
       "source_file": "tests/content.test.js",
       "source_location": "L1",
       "id": "tests_content_test_js",
-      "community": 6,
+      "community": 8,
       "norm_label": "content.test.js"
     },
     {
       "label": "localized()",
       "file_type": "code",
       "source_file": "tests/content.test.js",
-      "source_location": "L83",
+      "source_location": "L85",
       "id": "tests_content_test_localized",
-      "community": 6,
+      "community": 8,
       "norm_label": "localized()"
     },
     {
       "label": "studio()",
       "file_type": "code",
       "source_file": "tests/content.test.js",
-      "source_location": "L322",
+      "source_location": "L327",
       "id": "tests_content_test_studio",
-      "community": 6,
+      "community": 8,
       "norm_label": "studio()"
     },
     {
       "label": "correct()",
       "file_type": "code",
       "source_file": "tests/content.test.js",
-      "source_location": "L323",
+      "source_location": "L328",
       "id": "tests_content_test_correct",
-      "community": 6,
+      "community": 8,
       "norm_label": "correct()"
     },
     {
       "label": "feedback()",
       "file_type": "code",
       "source_file": "tests/content.test.js",
-      "source_location": "L496",
+      "source_location": "L501",
       "id": "tests_content_test_feedback",
-      "community": 6,
+      "community": 8,
       "norm_label": "feedback()"
     },
     {
       "label": "matching()",
       "file_type": "code",
       "source_file": "tests/content.test.js",
-      "source_location": "L519",
+      "source_location": "L524",
       "id": "tests_content_test_matching",
-      "community": 6,
+      "community": 8,
       "norm_label": "matching()"
     },
     {
@@ -585,7 +873,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L1",
       "id": "tests_models_test_js",
-      "community": 1,
+      "community": 4,
       "norm_label": "models.test.js"
     },
     {
@@ -594,7 +882,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L45",
       "id": "tests_models_test_area",
-      "community": 1,
+      "community": 4,
       "norm_label": "area()"
     },
     {
@@ -603,7 +891,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L46",
       "id": "tests_models_test_close",
-      "community": 1,
+      "community": 4,
       "norm_label": "close()"
     },
     {
@@ -612,7 +900,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L47",
       "id": "tests_models_test_get",
-      "community": 1,
+      "community": 2,
       "norm_label": "get()"
     },
     {
@@ -621,7 +909,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L48",
       "id": "tests_models_test_main",
-      "community": 1,
+      "community": 4,
       "norm_label": "main()"
     },
     {
@@ -630,7 +918,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L49",
       "id": "tests_models_test_item",
-      "community": 1,
+      "community": 4,
       "norm_label": "item()"
     },
     {
@@ -639,7 +927,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L50",
       "id": "tests_models_test_regionarea",
-      "community": 1,
+      "community": 4,
       "norm_label": "regionarea()"
     },
     {
@@ -648,7 +936,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L91",
       "id": "tests_models_test_ordinate",
-      "community": 1,
+      "community": 4,
       "norm_label": "ordinate()"
     },
     {
@@ -657,7 +945,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L114",
       "id": "tests_models_test_edge",
-      "community": 1,
+      "community": 4,
       "norm_label": "edge()"
     },
     {
@@ -666,7 +954,7 @@
       "source_file": "tests/models.test.js",
       "source_location": "L115",
       "id": "tests_models_test_on",
-      "community": 1,
+      "community": 4,
       "norm_label": "on()"
     }
   ],
@@ -707,9 +995,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L66",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_panel",
-      "confidence_score": 1.0
+      "target": "js_models_panel"
     },
     {
       "relation": "contains",
@@ -717,9 +1005,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_sample",
-      "confidence_score": 1.0
+      "target": "js_models_sample"
     },
     {
       "relation": "contains",
@@ -727,9 +1015,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_line",
-      "confidence_score": 1.0
+      "target": "js_models_line"
     },
     {
       "relation": "contains",
@@ -737,9 +1025,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_guide",
-      "confidence_score": 1.0
+      "target": "js_models_guide"
     },
     {
       "relation": "contains",
@@ -747,9 +1035,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_arrow",
-      "confidence_score": 1.0
+      "target": "js_models_arrow"
     },
     {
       "relation": "contains",
@@ -757,9 +1045,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_region",
-      "confidence_score": 1.0
+      "target": "js_models_region"
     },
     {
       "relation": "contains",
@@ -767,9 +1055,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_read",
-      "confidence_score": 1.0
+      "target": "js_models_read"
     },
     {
       "relation": "contains",
@@ -777,9 +1065,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_market",
-      "confidence_score": 1.0
+      "target": "js_models_market"
     },
     {
       "relation": "contains",
@@ -787,9 +1075,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_rect",
-      "confidence_score": 1.0
+      "target": "js_models_rect"
     },
     {
       "relation": "contains",
@@ -797,9 +1085,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_node",
-      "confidence_score": 1.0
+      "target": "js_models_node"
     },
     {
       "relation": "contains",
@@ -807,9 +1095,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_edge",
-      "confidence_score": 1.0
+      "target": "js_models_edge"
     },
     {
       "relation": "contains",
@@ -817,9 +1105,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L205",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_ac",
-      "confidence_score": 1.0
+      "target": "js_models_ac"
     },
     {
       "relation": "contains",
@@ -827,9 +1115,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L205",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_mc",
-      "confidence_score": 1.0
+      "target": "js_models_mc"
     },
     {
       "relation": "contains",
@@ -837,9 +1125,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L205",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_ar",
-      "confidence_score": 1.0
+      "target": "js_models_ar"
     },
     {
       "relation": "contains",
@@ -847,9 +1135,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L205",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_models_js",
-      "target": "js_models_mr",
-      "confidence_score": 1.0
+      "target": "js_models_mr"
     },
     {
       "relation": "calls",
@@ -858,9 +1146,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_models_line",
-      "target": "js_models_curve",
-      "confidence_score": 1.0
+      "target": "js_models_curve"
     },
     {
       "relation": "calls",
@@ -869,9 +1157,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_models_read",
-      "target": "js_models_point",
-      "confidence_score": 1.0
+      "target": "js_models_point"
     },
     {
       "relation": "calls",
@@ -880,9 +1168,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_models_market",
-      "target": "js_models_line",
-      "confidence_score": 1.0
+      "target": "js_models_line"
     },
     {
       "relation": "calls",
@@ -891,9 +1179,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_models_rect",
-      "target": "js_models_line",
-      "confidence_score": 1.0
+      "target": "js_models_line"
     },
     {
       "relation": "calls",
@@ -902,9 +1190,9 @@
       "source_file": "assets/js/models.js",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_models_read",
-      "target": "js_models_guide",
-      "confidence_score": 1.0
+      "target": "js_models_guide"
     },
     {
       "relation": "calls",
@@ -913,9 +1201,371 @@
       "source_file": "assets/js/models.js",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_models_rect",
-      "target": "js_models_region",
+      "target": "js_models_region"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_language"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_section"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_addlesson"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_evidencetext"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L93",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_figure"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L130",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_demandchange"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L137",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_supplychange"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L247",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_gap"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L543",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_closinggap"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L550",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_3_js",
+      "target": "js_unit_3_keynesianfiscal"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "js_unit_3_addlesson",
+      "target": "tests_models_test_get"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-3.js",
+      "source_location": "L247",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_3_gap",
+      "target": "js_unit_3_demandchange"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/challenge-translations.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "assets_js_challenge_translations_js",
+      "target": "js_challenge_translations_challenge",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_topic"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L278",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_read"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L279",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_line"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L280",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_point"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L281",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_panel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L284",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_visual"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L292",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_projections"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L295",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_tradegraph"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L381",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_currencygraph"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L528",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_practice"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L660",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_limitationfor"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L663",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_unit_4_js",
+      "target": "js_unit_4_copylesson"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L661",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_limitationfor",
+      "target": "js_unit_4_read"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L667",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_copylesson",
+      "target": "js_unit_4_read"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L300",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_tradegraph",
+      "target": "js_unit_4_line"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L382",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_currencygraph",
+      "target": "js_unit_4_line"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L297",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_tradegraph",
+      "target": "js_unit_4_point"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L386",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_currencygraph",
+      "target": "js_unit_4_point"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L298",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_tradegraph",
+      "target": "js_unit_4_panel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L396",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_currencygraph",
+      "target": "js_unit_4_panel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L305",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_tradegraph",
+      "target": "js_unit_4_projections"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/unit-4.js",
+      "source_location": "L676",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_unit_4_copylesson",
+      "target": "js_unit_4_limitationfor"
     },
     {
       "relation": "contains",
@@ -1123,9 +1773,9 @@
       "source_file": "assets/js/app.js",
       "source_location": "L84",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_app_js",
-      "target": "js_app_guidedstudio",
-      "confidence_score": 1.0
+      "target": "js_app_guidedstudio"
     },
     {
       "relation": "contains",
@@ -1141,6 +1791,46 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets/js/app.js",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_app_js",
+      "target": "js_app_staticplot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L138",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_app_js",
+      "target": "js_app_lessonvisual"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L158",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_app_js",
+      "target": "js_app_workedexample"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "assets_js_app_js",
+      "target": "js_app_writtenchallenge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
       "source_location": "L40",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -1151,11 +1841,21 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets/js/app.js",
+      "source_location": "L202",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "assets_js_app_js",
+      "target": "js_app_routetarget"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
       "source_location": "L115",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "assets_js_app_js",
-      "target": "js_app_routefocus",
-      "confidence_score": 1.0
+      "target": "js_app_routefocus"
     },
     {
       "relation": "contains",
@@ -1339,9 +2039,9 @@
       "source_file": "assets/js/app.js",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_app_guidedstudio",
-      "target": "js_app_t",
-      "confidence_score": 1.0
+      "target": "js_app_t"
     },
     {
       "relation": "calls",
@@ -1353,6 +2053,39 @@
       "confidence_score": 1.0,
       "source": "js_app_model",
       "target": "js_app_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L143",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonvisual",
+      "target": "js_app_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L160",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_workedexample",
+      "target": "js_app_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L168",
+      "weight": 1.0,
+      "source": "js_app_writtenchallenge",
+      "target": "js_app_t",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1385,6 +2118,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "js_app_model",
+      "target": "js_app_label"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L162",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_workedexample",
       "target": "js_app_label"
     },
     {
@@ -1581,9 +2325,9 @@
       "source_file": "assets/js/app.js",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_app_guidedstudio",
-      "target": "js_app_add",
-      "confidence_score": 1.0
+      "target": "js_app_add"
     },
     {
       "relation": "calls",
@@ -1595,6 +2339,39 @@
       "confidence_score": 1.0,
       "source": "js_app_model",
       "target": "js_app_add"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L140",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonvisual",
+      "target": "js_app_add"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L159",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_workedexample",
+      "target": "js_app_add"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L167",
+      "weight": 1.0,
+      "source": "js_app_writtenchallenge",
+      "target": "js_app_add",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1768,9 +2545,9 @@
       "source_file": "assets/js/app.js",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "js_app_svggraph",
-      "target": "js_app_map",
-      "confidence_score": 1.0
+      "target": "js_app_map"
     },
     {
       "relation": "calls",
@@ -1781,6 +2558,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "js_app_model",
+      "target": "js_app_map"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L183",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonpage",
       "target": "js_app_map"
     },
     {
@@ -1854,6 +2642,28 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "assets/js/app.js",
+      "source_location": "L136",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_staticplot",
+      "target": "js_app_svggraph"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L199",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonpage",
+      "target": "js_app_guidedstudio"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
       "source_location": "L40",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -1865,11 +2675,88 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "assets/js/app.js",
+      "source_location": "L146",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonvisual",
+      "target": "js_app_staticplot"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonpage",
+      "target": "js_app_staticplot"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L177",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonpage",
+      "target": "js_app_lessonvisual"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L185",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_lessonpage",
+      "target": "js_app_workedexample"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L233",
+      "weight": 1.0,
+      "source": "js_app_lessonpage",
+      "target": "js_app_writtenchallenge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
       "source_location": "L41",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "js_app_render",
       "target": "js_app_lessonpage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L211",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_routefocus",
+      "target": "js_app_routetarget"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/app.js",
+      "source_location": "L227",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "js_app_render",
+      "target": "js_app_routetarget"
     },
     {
       "relation": "contains",
@@ -1917,9 +2804,9 @@
       "source_file": "tests/browser-check.js",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_browser_check_js",
-      "target": "tests_browser_check_key",
-      "confidence_score": 1.0
+      "target": "tests_browser_check_key"
     },
     {
       "relation": "contains",
@@ -1927,9 +2814,9 @@
       "source_file": "tests/browser-check.js",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_browser_check_js",
-      "target": "tests_browser_check_tabto",
-      "confidence_score": 1.0
+      "target": "tests_browser_check_tabto"
     },
     {
       "relation": "calls",
@@ -1960,9 +2847,9 @@
       "source_file": "tests/browser-check.js",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_browser_check_key",
-      "target": "tests_browser_check_send",
-      "confidence_score": 1.0
+      "target": "tests_browser_check_send"
     },
     {
       "relation": "calls",
@@ -1982,9 +2869,9 @@
       "source_file": "tests/browser-check.js",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_browser_check_tabto",
-      "target": "tests_browser_check_ev",
-      "confidence_score": 1.0
+      "target": "tests_browser_check_ev"
     },
     {
       "relation": "calls",
@@ -2004,9 +2891,9 @@
       "source_file": "tests/browser-check.js",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_browser_check_tabto",
-      "target": "tests_browser_check_key",
-      "confidence_score": 1.0
+      "target": "tests_browser_check_key"
     },
     {
       "relation": "contains",
@@ -2024,9 +2911,9 @@
       "source_file": "tests/content.test.js",
       "source_location": "L322",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_content_test_js",
-      "target": "tests_content_test_studio",
-      "confidence_score": 1.0
+      "target": "tests_content_test_studio"
     },
     {
       "relation": "contains",
@@ -2034,9 +2921,9 @@
       "source_file": "tests/content.test.js",
       "source_location": "L323",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_content_test_js",
-      "target": "tests_content_test_correct",
-      "confidence_score": 1.0
+      "target": "tests_content_test_correct"
     },
     {
       "relation": "contains",
@@ -2044,9 +2931,9 @@
       "source_file": "tests/content.test.js",
       "source_location": "L496",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_content_test_js",
-      "target": "tests_content_test_feedback",
-      "confidence_score": 1.0
+      "target": "tests_content_test_feedback"
     },
     {
       "relation": "contains",
@@ -2054,9 +2941,9 @@
       "source_file": "tests/content.test.js",
       "source_location": "L519",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_content_test_js",
-      "target": "tests_content_test_matching",
-      "confidence_score": 1.0
+      "target": "tests_content_test_matching"
     },
     {
       "relation": "contains",
@@ -2064,9 +2951,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_area",
-      "confidence_score": 1.0
+      "target": "tests_models_test_area"
     },
     {
       "relation": "contains",
@@ -2074,9 +2961,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_close",
-      "confidence_score": 1.0
+      "target": "tests_models_test_close"
     },
     {
       "relation": "contains",
@@ -2084,9 +2971,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_get",
-      "confidence_score": 1.0
+      "target": "tests_models_test_get"
     },
     {
       "relation": "contains",
@@ -2094,9 +2981,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_main",
-      "confidence_score": 1.0
+      "target": "tests_models_test_main"
     },
     {
       "relation": "contains",
@@ -2104,9 +2991,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_item",
-      "confidence_score": 1.0
+      "target": "tests_models_test_item"
     },
     {
       "relation": "contains",
@@ -2114,9 +3001,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_regionarea",
-      "confidence_score": 1.0
+      "target": "tests_models_test_regionarea"
     },
     {
       "relation": "contains",
@@ -2124,9 +3011,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L91",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_ordinate",
-      "confidence_score": 1.0
+      "target": "tests_models_test_ordinate"
     },
     {
       "relation": "contains",
@@ -2134,9 +3021,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L114",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_edge",
-      "confidence_score": 1.0
+      "target": "tests_models_test_edge"
     },
     {
       "relation": "contains",
@@ -2144,9 +3031,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L115",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_js",
-      "target": "tests_models_test_on",
-      "confidence_score": 1.0
+      "target": "tests_models_test_on"
     },
     {
       "relation": "calls",
@@ -2155,9 +3042,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_regionarea",
-      "target": "tests_models_test_area",
-      "confidence_score": 1.0
+      "target": "tests_models_test_area"
     },
     {
       "relation": "calls",
@@ -2166,9 +3053,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_item",
-      "target": "tests_models_test_main",
-      "confidence_score": 1.0
+      "target": "tests_models_test_main"
     },
     {
       "relation": "calls",
@@ -2177,9 +3064,9 @@
       "source_file": "tests/models.test.js",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_regionarea",
-      "target": "tests_models_test_main",
-      "confidence_score": 1.0
+      "target": "tests_models_test_main"
     },
     {
       "relation": "calls",
@@ -2188,11 +3075,11 @@
       "source_file": "tests/models.test.js",
       "source_location": "L91",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_models_test_ordinate",
-      "target": "tests_models_test_item",
-      "confidence_score": 1.0
+      "target": "tests_models_test_item"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "377f71c12ba0b5549bf2d5c3c05bd46f0764c05f"
+  "built_at_commit": "d1fb2ea3764ee7f54be7434733d1c83cfa87d8de"
 }

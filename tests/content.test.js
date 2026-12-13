@@ -2,6 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const checklist = require('../docs/coverage-checklist.json');
 const lessons = require('../assets/js/content-en.js');
+const legacyLessons = lessons.filter(lesson => lesson.unit <= 2);
+const newUnits = [require('../assets/js/unit-3.js'), require('../assets/js/unit-4.js')];
 test('lessons provide the fixed curriculum and usable learning activities', () => {
   assert.deepEqual(lessons.map(x => x.id), Object.keys(checklist));
   for (const l of lessons) {
@@ -12,7 +14,7 @@ test('lessons provide the fixed curriculum and usable learning activities', () =
     assert.equal(l.quiz.options.length,4); assert.equal(l.quiz.feedback.length,4); assert.ok(l.quiz.feedback.every(Boolean)); assert.ok(Number.isInteger(l.quiz.answer) && l.quiz.answer >= 0 && l.quiz.answer < 4);
     assert.ok(l.worked.prompt && l.worked.steps.length && l.worked.conclusion && l.challenge.prompt && l.challenge.modelAnswer && l.challenge.rubric.length);
     assert.deepEqual(l.coverage.map(c => c.id), checklist[l.id].map(c => c.id));
-    for (const c of l.coverage) { assert.ok(['taught','summary','omitted'].includes(c.status)); assert.ok(c.point && c.evidence); if (c.status !== 'omitted') assert.ok(['worked','quiz','challenge',...l.sections.map(s => 'section:'+s.id),...l.diagrams.map(d=>'diagram:'+d.id)].includes(c.evidence)); }
+    for (const c of l.coverage) { assert.ok(['taught','summary','omitted'].includes(c.status)); assert.ok(c.point && c.evidence); if (c.status !== 'omitted') assert.ok(['worked','quiz','challenge',...l.sections.map(s => 'section:'+s.id),...l.diagrams.map(d=>'diagram:'+d.id),...newUnits.flatMap(unit => (unit.visuals[l.id] || []).map(visual => 'visual:'+visual.id))].includes(c.evidence)); }
   }
 });
 
@@ -108,6 +110,9 @@ test('locale overlays register as classic scripts without altering canonical les
   const vm = require('node:vm');
   const context = {};
   vm.createContext(context);
+  for (const unit of [3, 4]) {
+    vm.runInContext(fs.readFileSync(require.resolve(`../assets/js/unit-${unit}.js`), 'utf8'), context);
+  }
   vm.runInContext(fs.readFileSync(require.resolve('../assets/js/content-en.js'), 'utf8'), context);
   const before = JSON.stringify(context.ECON_LESSONS);
   for (const file of ['ja','ko','zh-hant-hk']) {
@@ -358,10 +363,9 @@ test('canonical guided construction feedback explains visible steps and regulate
 
 test('guided drafting preserves the original lessons, twelve summaries and frozen checklist',()=>{
   const crypto=require('node:crypto');
-  const fs=require('node:fs');
-  const legacy=lessons.map(({diagrams,coverage,...rest})=>rest);
+  const legacy=legacyLessons.map(({diagrams,coverage,...rest})=>rest);
   assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacy)).digest('hex'),'ed3908b6ad44b15931750e220c7c18664e88053758fdbb6230ea0c9a8eebed3d');
-  assert.deepEqual(lessons.flatMap(l=>l.coverage).filter(c=>c.status==='summary'),[
+  assert.deepEqual(legacyLessons.flatMap(l=>l.coverage).filter(c=>c.status==='summary'),[
   {
     "id": "1.2.smith",
     "point": "18th-century Smith and laissez-faire",
@@ -435,8 +439,9 @@ test('guided drafting preserves the original lessons, twelve summaries and froze
     "evidence": "section:hl"
   }
 ]);
-  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(require.resolve('../docs/coverage-checklist.json'))).digest('hex'),'764fe949784a296fb22efe8b2c32a49198d98afc8ca1a23474165f95ced98330');
-  assert.equal(lessons.flatMap(l=>l.coverage).length,113);
+  const legacyChecklist = Object.fromEntries(legacyLessons.map(lesson => [lesson.id, checklist[lesson.id]]));
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacyChecklist, null, 2)+'\n').digest('hex'),'764fe949784a296fb22efe8b2c32a49198d98afc8ca1a23474165f95ced98330');
+  assert.equal(legacyLessons.flatMap(l=>l.coverage).length,113);
 });
 
 test('all frozen objectives have activated matching diagram evidence',()=>{
@@ -483,7 +488,7 @@ test('all frozen objectives have activated matching diagram evidence',()=>{
     '2.12.circular_flow_diagram',
   ]);
   assert.equal(frozenIds.size, 40);
-  const coverage = lessons.flatMap(l => l.coverage);
+  const coverage = legacyLessons.flatMap(l => l.coverage);
   assert.deepEqual(Object.fromEntries(['taught','summary','omitted'].map(status => [status,coverage.filter(c => c.status === status).length])), {taught:101,summary:12,omitted:0});
   assert.equal(coverage.filter(c => frozenIds.has(c.id)).length, 40);
   for (const c of coverage.filter(c => frozenIds.has(c.id))) {
@@ -556,3 +561,87 @@ for (const locale of ['ja','ko','zh-hant-hk']) {
     assert.deepEqual({studios,scenarios,layers,extensions},{studios:40,scenarios:67,layers:197,extensions:15});
   });
 }
+
+test('all 145 new objectives have the exact evidence designated by the independent guide ledger', () => {
+  const fs = require('node:fs');
+  const ledger = fs.readFileSync(require.resolve('../docs/four-unit-guide-ledger.md'), 'utf8');
+  const objectives = [...ledger.matchAll(/^\| ([34]\.[^ |]+) \| [^|]+ \| (common|hl) \| (\w+) \| (\S+) \|/gm)];
+  assert.equal(objectives.length, 145);
+  assert.equal(new Set(objectives.map(row => row[1])).size, 145);
+  const expectedIds = [2, 12, 7, 10].flatMap((count, unit) =>
+    Array.from({length: count}, (_, index) => `${unit + 1}.${index + 1}`));
+  assert.deepEqual(lessons.map(lesson => lesson.id), expectedIds);
+  assert.equal(lessons.flatMap(lesson => lesson.coverage).length, 258);
+  for (const unit of newUnits) {
+    for (const lesson of unit.lessons) {
+      assert.deepEqual(checklist[lesson.id], unit.checklist[lesson.id]);
+      const figures = unit.visuals[lesson.id];
+      assert.ok(figures.length, lesson.id);
+      assert.equal(new Set(figures.map(figure => figure.id)).size, figures.length, lesson.id);
+      for (const [, id, scope, skill, evidence] of objectives.filter(row => row[1].startsWith(lesson.id+'.'))) {
+        const objective = checklist[lesson.id].find(item => item.id === id);
+        assert.equal(objective?.scope, scope, id);
+        const coverage = lesson.coverage.find(item => item.id === id);
+        assert.equal(coverage?.status, 'taught', id);
+        assert.equal(coverage?.evidence, evidence, id);
+        const [type, target] = evidence.split(':');
+        if (type === 'section') {
+          assert.equal(lesson.sections.find(section => section.id === target)?.scope, scope, id);
+        } else {
+          const figure = figures.find(item => item.id === target);
+          assert.equal(figure?.scope, scope, id);
+          if (skill === 'diagram') assert.ok(figure.panels?.length, id);
+        }
+      }
+      for (const figure of figures) {
+        assert.notEqual(Boolean(figure.rows), Boolean(figure.panels), figure.id);
+        for (const panel of figure.panels ?? []) {
+          assert.ok(Number.isFinite(panel.xMax) && panel.xMax > 0, figure.id);
+          assert.ok(Number.isFinite(panel.yMax) && panel.yMax > 0, figure.id);
+          const linework = ['regions', 'curves', 'guides', 'arrows', 'edges']
+            .flatMap(kind => panel[kind] || []);
+          assert.ok(linework.length || panel.nodes?.length || panel.points?.length, figure.id);
+          for (const item of linework) {
+            assert.ok(item.points.length >= 2, item.key);
+            assert.ok(item.points.every(point => point.length === 2 && point.every(Number.isFinite)), item.key);
+          }
+          for (const item of [...(panel.nodes || []), ...(panel.points || [])]) {
+            assert.ok(Number.isFinite(item.x) && Number.isFinite(item.y), item.key);
+          }
+        }
+        const keys = figure.rows?.flat() ?? figure.panels.flatMap(panel => [
+          panel.key, ...(panel.axisFree ? [] : [panel.xLabel, panel.yLabel]),
+          ...['regions', 'curves', 'guides', 'arrows', 'edges', 'nodes', 'points']
+            .flatMap(kind => (panel[kind] || []).map(item => {
+              assert.equal(item.layer, 'base', item.key);
+              return item.key;
+            })),
+        ]);
+        for (const locale of ['en', 'ja', 'ko', 'zh-Hant-HK']) {
+          const copy = figure.copy[locale];
+          assert.ok(copy.title.trim() && copy.caption.trim(), figure.id+' '+locale);
+          for (const key of keys) assert.ok(copy.labels[key]?.trim(), figure.id+' '+locale+' '+key);
+        }
+      }
+    }
+  }
+});
+
+test('written challenges have complete translations for all three learner languages', () => {
+  const localized = require('../assets/js/challenge-translations.js');
+  assert.deepEqual(Object.keys(localized).sort(), ['ja', 'ko', 'zh-Hant-HK']);
+  for (const [locale, topics] of Object.entries(localized)) {
+    assert.deepEqual(Object.keys(topics).sort(), lessons.map(lesson => lesson.id).sort());
+    for (const lesson of lessons) {
+      const {prompt, modelAnswer, rubric} = topics[lesson.id];
+      const path = locale+'/'+lesson.id;
+      assert.equal(rubric.length, lesson.challenge.rubric.length, path);
+      for (const text of [prompt, modelAnswer, ...rubric]) {
+        assert.ok(typeof text === 'string' && text.trim(), path);
+        assert.match(text, /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/, path);
+      }
+      assert.notEqual(prompt, lesson.challenge.prompt, path);
+      assert.notEqual(modelAnswer, lesson.challenge.modelAnswer, path);
+    }
+  }
+});

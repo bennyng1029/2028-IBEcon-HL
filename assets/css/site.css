@@ -5,3 +5,56 @@
 .locale-reset-notice{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 .guided-svg .annotation-leader{stroke:#62438a;stroke-width:1;stroke-dasharray:2 2}
+
+.lesson-layout > article > h1 {
+  font-size: clamp(1.95rem, 4.6vw, 3.4rem);
+  max-width: 22ch;
+  margin: .35rem 0 .65rem;
+}
+.lesson-layout > article > .eyebrow { margin: 0; }
+.lesson-layout > article > .lead { font-size: 1.05rem; margin: .65rem 0; }
+.lesson-visual-lead > .panel { margin-top: .9rem; }
+.lesson-visual, .lesson-calculator, .visual-sequence { min-width: 0; }
+.lesson-visual h2, .lesson-calculator h2, .visual-sequence h2 {
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  margin: 0 0 .4rem;
+}
+.lesson-visual .visual-caption, .lesson-calculator > p { margin: .4rem 0 .8rem; }
+.lesson-visual .guided-svg { width: 100%; min-width: 460px; }
+.lesson-visual .diagram-scroll-hint { margin: .3rem 0; }
+.lesson-visual .graph-legend { font-size: .9rem; margin: .65rem 0 .15rem; }
+.lesson-calculator .model-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+.lesson-calculator .model-grid p { margin: .35rem 0; }
+.calculator-notes { margin: .85rem 0 0; }
+.lesson-detail section { margin-top: 1.15rem; }
+.lesson-detail section h2 { font-size: 1.3rem; margin: 0 0 .45rem; }
+.lesson-detail section p { margin: .45rem 0; }
+.visual-sequence ol { display: grid; gap: .45rem; padding-left: 1.55rem; }
+.visual-sequence li {
+  background: #eef5f1;
+  border-inline-start: 3px solid var(--teal);
+  border-radius: 5px;
+  padding: .4rem .6rem;
+}
+.visual-table-scroll { overflow-x: auto; max-width: 100%; }
+.visual-table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+.visual-table th, .visual-table td {
+  padding: .5rem .65rem;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+.visual-table thead { background: #e5f2ef; }
+.visual-table tbody tr:nth-child(even) { background: #f4f8f5; }
+.lesson-visual:focus-visible, .visual-table-scroll:focus-visible { outline: 3px solid #b078db; outline-offset: 3px; }
+.sidebar { max-height: calc(100vh - 2rem); overflow-y: auto; }
+@media (max-width: 700px) {
+  .visual-table { line-height: 1.35; overflow-wrap: anywhere; }
+  .visual-table:has(thead th:nth-child(3):last-child) { table-layout: fixed; }
+  .visual-table th, .visual-table td { padding: .4rem .45rem; }
+  .sidebar { max-height: none; }
+  .sidebar.panel { margin: 0; padding: .65rem .85rem; }
+  .lesson-menu { margin: 0; }
+  .lesson-layout { gap: 1rem; }
+  .lesson-calculator .model-grid { grid-template-columns: minmax(0, 1fr); }
+}

@@ -9045,4 +9045,10 @@ globalThis.ECON_TRANSLATIONS['ko'] = {
     ]
   }
 };
-if (typeof module !== 'undefined') module.exports = globalThis.ECON_TRANSLATIONS['ko'];
+{
+  const units = typeof module === 'undefined'
+    ? [globalThis.ECON_UNIT_3, globalThis.ECON_UNIT_4]
+    : [require('./unit-3.js'), require('./unit-4.js')];
+  for (const unit of units) Object.assign(globalThis.ECON_TRANSLATIONS['ko'], unit.translations['ko']);
+  if (typeof module !== 'undefined') module.exports = globalThis.ECON_TRANSLATIONS['ko'];
+}

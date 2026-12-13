@@ -18,5 +18,45 @@
  ja:['当初の状態','最終の状態','現在の図','図を左右にスクロールして全体を確認できます。番号は下の凡例と対応します。','言語を変更すると図の練習はリセットされます。選択中のレッスンと保存済み完了記録は維持されます。','シナリオ','作図を表示しました。練習を完了したことにはなりません。','作図済みの層','図を組み立てる','当初と最終を比較','作図を表示','練習をリセット','仕組みを説明','任意のHL計算チェック'],
  ko:['초기 상태','최종 상태','현재 그림','그림을 가로로 스크롤하여 전체 크기로 확인하세요. 번호는 아래 범례와 일치합니다.','언어를 변경하면 그림 연습이 초기화됩니다. 선택한 수업과 저장된 완료 기록은 유지됩니다.','시나리오','작도 과정을 공개했습니다. 연습을 완료한 것은 아닙니다.','완성한 작도 단계','그림 구성하기','초기 및 최종 비교','작도 공개','연습 초기화','원리 설명','선택 HL 계산 확인'],
  'zh-Hant-HK':['初始狀態','最終狀態','目前圖表','可左右捲動圖表，以完整大小查看。編號對應下方圖例。','切換語言會重設圖表練習；目前課題及已儲存的完成記錄會保留。','情境','已顯示作圖過程；這不代表已完成練習。','已構建圖層','構建圖表','比較初始與最終','顯示作圖過程','重設練習','解釋機制','自選HL計算測驗']};
- const dict={}; for(const [locale,values] of Object.entries({en,ja,ko,'zh-Hant-HK':zh})){if(values.length!==keys.length) throw new Error('UI key count '+locale);dict[locale]=Object.freeze(Object.fromEntries([...keys.map((k,i)=>[k,values[i]]),...extraKeys.map((k,i)=>[k,extra[locale][i]]),...fixKeys.map((k,i)=>[k,fixes[locale][i]]),...diagramKeys.map((k,i)=>[k,diagramStrings[locale][i]])]));} root.ECON_UI=Object.freeze(dict); if(typeof module!=='undefined')module.exports=dict;
+ const lessonKeys=['lessonDetails','modelDetails','moreVisuals','englishQuestion','englishVersion'];
+ const lessonStrings={
+ en:['Read the explanation','Model assumptions and limits','More diagrams and data','Question in English','English version'],
+ ja:['詳しい解説','モデルの前提と限界','その他の図表とデータ','英語の問題文','英語版'],
+ ko:['자세한 설명','모형의 가정과 한계','더 많은 도표와 자료','영어 문제','영어 원문'],
+ 'zh-Hant-HK':['閱讀詳細解說','模型的假設及限制','更多圖表及數據','英文題目','英文原文']};
+ const comparisonCopy = {
+ '1.2': {
+   en:['Evidence or judgment?', 'Identify what can be tested and what depends on values.', ['Statement', 'Example'], ['Positive (testable)', 'A higher fare reduced bus trips by 5%.'], ['Normative (value judgment)', 'Bus travel should be cheaper.']],
+   ja:['事実の検証か、価値判断か？', '検証できる主張と価値観に基づく主張を見分けよう。', ['主張の種類', '例'], ['実証的（Positive）', '運賃の引き上げ後、バスの利用回数は5%減った。'], ['規範的（Normative）', 'バスの運賃をもっと安くするべきだ。']],
+   ko:['검증할 주장인가, 가치 판단인가?', '검증할 수 있는 주장과 가치 판단이 필요한 주장을 구별해 보세요.', ['주장의 종류', '예시'], ['실증적 (Positive)', '요금 인상으로 버스 이용 건수가 5% 감소했다.'], ['규범적 (Normative)', '버스 요금은 더 저렴해야 한다.']],
+   'zh-Hant-HK':['可驗證的主張，還是價值判斷？', '找出哪些說法可用證據驗證，哪些取決於價值觀。', ['主張類別', '例子'], ['實證（Positive）', '加價令巴士乘搭次數減少了5%。'], ['規範（Normative）', '巴士車費應該更便宜。']]
+ },
+ '2.4': {
+   en:['Why choose the same plan?', 'An unchanged choice can reflect careful comparison or the influence of a default.', ['Explanation', 'What drives the choice?'], ['Utility maximization', 'After comparing price and coverage, the customer prefers the current plan.'], ['Default and status quo bias', 'The customer sticks with automatic renewal without checking alternatives.']],
+   ja:['なぜ同じプランを選ぶのか？', '選択が同じでも、比較して決めた場合と初期設定の影響を受けた場合がある。', ['説明', '選択を左右するもの'], ['効用最大化（Utility maximization）', '料金と保障を比較し、加入中のプランが最適と判断する。'], ['初期設定と現状維持バイアス（Default and status quo bias）', '他の選択肢を調べず、自動更新のままにする。']],
+   ko:['왜 같은 상품을 선택할까?', '선택이 그대로여도 신중하게 비교한 결과일 수도, 기본 설정의 영향일 수도 있습니다.', ['설명', '선택에 영향을 주는 요인'], ['효용 극대화 (Utility maximization)', '가격과 보장 범위를 비교한 후 현재 상품을 선택한다.'], ['기본 설정과 현상 유지 편향 (Default and status quo bias)', '다른 상품을 살피지 않고 자동 갱신을 유지한다.']],
+   'zh-Hant-HK':['為何選同一個計劃？', '選擇維持不變，可能源於仔細比較，也可能受預設選項影響。', ['解釋', '選擇的成因'], ['效用最大化（Utility maximization）', '顧客比較價格和保障範圍後，認為現有計劃最合適。'], ['預設選項與現狀偏誤（Default and status quo bias）', '顧客沒有比較其他計劃，任由合約自動續期。']]
+ },
+ '2.9': {
+   en:['Where do public goods fit?', 'Read across for rivalry in use and down for whether non-payers can be excluded.', ['Exclusion', 'Rivalrous', 'Non-rivalrous'], ['Excludable', 'Bread (private good)', 'Encrypted broadcast (club good)'], ['Non-excludable', 'Open-access fish stocks (common resource)', 'National defence (public good)']],
+   ja:['公共財はどの分類に入る？', '列は消費の競合性、行は非支払者を排除できるかどうかを表す。', ['排除可能性', '競合性あり（Rivalrous）', '非競合（Non-rivalrous）'], ['排除可能（Excludable）', 'パン（私的財）', '暗号化放送（クラブ財）'], ['非排除（Non-excludable）', '自由に漁獲できる魚（共有資源）', '国防（公共財）']],
+   ko:['공공재는 어디에 속할까?', '열은 소비의 경합성, 행은 비용을 내지 않은 사람을 배제할 수 있는지를 보여 줍니다.', ['배제 가능성', '경합성 (Rivalrous)', '비경합성 (Non-rivalrous)'], ['배제 가능 (Excludable)', '빵 (사적재)', '암호화 방송 (클럽재)'], ['비배제적 (Non-excludable)', '자유롭게 잡을 수 있는 어족 자원 (공유 자원)', '국방 (공공재)']],
+   'zh-Hant-HK':['公共物品屬於哪一格？', '橫向看消費是否有競爭性，縱向看能否排除不付費人士。', ['排他性', '有競爭性（Rivalrous）', '無競爭性（Non-rivalrous）'], ['可排他（Excludable）', '麵包（私人物品）', '加密廣播（俱樂部物品）'], ['不可排他（Non-excludable）', '可自由捕撈的魚群（共有資源）', '國防（公共物品）']]
+ },
+ '2.10': {
+   en:['When is the information hidden?', 'In insurance, hidden risk affects who signs up. Hidden action affects behaviour after the contract.', ['Timing', 'Problem', 'Insurance example'], ['Before signing', 'Adverse selection', 'Higher-risk drivers are more likely to buy cover at a pooled premium.'], ['After signing', 'Moral hazard', 'An insured driver may take less care because they bear less of the cost of a crash.']],
+   ja:['情報はいつ隠れているか？', '保険では、見えないリスクが契約者の構成を変え、見えない行動が契約後の振る舞いを変える。', ['時期', '問題', '保険の例'], ['契約前', '逆選択（Adverse selection）', '一律の保険料では、リスクの高い運転者ほど加入しやすい。'], ['契約後', 'モラルハザード（Moral hazard）', '事故の自己負担が減るため、運転者の注意が弱まる場合がある。']],
+   ko:['정보는 언제 숨겨져 있을까?', '보험에서 숨겨진 위험은 가입자 구성을, 숨겨진 행동은 계약 후 행동을 바꿉니다.', ['시점', '문제', '보험 사례'], ['계약 전', '역선택 (Adverse selection)', '보험료가 같으면 위험도가 높은 운전자가 더 많이 가입할 수 있다.'], ['계약 후', '도덕적 해이 (Moral hazard)', '사고 비용을 덜 부담하는 운전자는 운전할 때 주의를 덜 기울일 수 있다.']],
+   'zh-Hant-HK':['資料何時被隱藏？', '以保險為例，隱藏的風險影響誰會投保，難以觀察的行為則影響投保後的做法。', ['時間', '問題', '保險例子'], ['簽約前', '逆向選擇（Adverse selection）', '保費劃一時，高風險司機較可能投保。'], ['簽約後', '道德風險（Moral hazard）', '受保司機承擔的意外成本較少，可能會降低警覺。']]
+ }
+ };
+ root.ECON_LEGACY_VISUALS=Object.fromEntries(Object.entries(comparisonCopy).map(([id,locales])=>{
+   const rows=locales.en.slice(2).map((row,r)=>row.map((_,c)=>r+'-'+c));
+   const copy=Object.fromEntries(Object.entries(locales).map(([locale,[title,caption,...cells]])=>{
+     const labels=Object.fromEntries(rows.flatMap((row,r)=>row.map((key,c)=>[key,cells[r][c]])));
+     return [locale,{title,caption,labels}];
+   }));
+   return [id,[{id:'comparison',scope:['2.4','2.10'].includes(id)?'hl':'common',rows,copy}]];
+ }));
+ const dict={}; for(const [locale,values] of Object.entries({en,ja,ko,'zh-Hant-HK':zh})){if(values.length!==keys.length) throw new Error('UI key count '+locale);dict[locale]=Object.freeze(Object.fromEntries([...keys.map((k,i)=>[k,values[i]]),...extraKeys.map((k,i)=>[k,extra[locale][i]]),...fixKeys.map((k,i)=>[k,fixes[locale][i]]),...diagramKeys.map((k,i)=>[k,diagramStrings[locale][i]]),...lessonKeys.map((k,i)=>[k,lessonStrings[locale][i]])]));} root.ECON_UI=Object.freeze(dict); if(typeof module!=='undefined')module.exports=dict;
 })(globalThis);

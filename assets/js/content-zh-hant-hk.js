@@ -824,7 +824,7 @@ globalThis.ECON_TRANSLATIONS['zh-Hant-HK'] = {
         "heading": "陳述與證據",
         "body": [
           "Positive陳述原則上能以證據檢驗；normative陳述表達事情應如何的價值判斷。經濟學家建立模型、列明ceteris paribus（其他相關因素不變）等假設、推導假說，再比對預測與證據。可靠證據推翻預測時，可促成修訂。",
-          "Hypothesis是模型的具體預測，例如「其他條件不變，巴士減價會增加乘車次數」。模型刻意選取關係；theory則是由推理及證據支持的較廣解釋。先以數據檢驗，考慮其他成因，再把相關性視為因果。反證可挑戰機制或假設。",
+          "Hypothesis是模型的具體預測，例如「其他條件不變，巴士減價會增加乘車次數」。模型刻意選取關係；theory則是由推理及證據支持的較廣解釋。先以數據檢驗預測，並考慮其他可能成因，再判斷相關是否代表因果。反證可挑戰機制或假設。",
           "「巴士票價下跌10%」即使錯誤仍是positive，因可檢驗。「巴士應價格相宜」包含價值判斷，屬normative。Equality指相等分配；equity關乎公平。收入及出行需要不同時，相同車費也可被認為不公平。政策論證常結合可檢驗預測和明示的公平準則。"
         ],
         "limitation": "單靠觀察證據未必能確立因果關係。"
@@ -9045,4 +9045,10 @@ globalThis.ECON_TRANSLATIONS['zh-Hant-HK'] = {
     ]
   }
 };
-if (typeof module !== 'undefined') module.exports = globalThis.ECON_TRANSLATIONS['zh-Hant-HK'];
+{
+  const units = typeof module === 'undefined'
+    ? [globalThis.ECON_UNIT_3, globalThis.ECON_UNIT_4]
+    : [require('./unit-3.js'), require('./unit-4.js')];
+  for (const unit of units) Object.assign(globalThis.ECON_TRANSLATIONS['zh-Hant-HK'], unit.translations['zh-Hant-HK']);
+  if (typeof module !== 'undefined') module.exports = globalThis.ECON_TRANSLATIONS['zh-Hant-HK'];
+}

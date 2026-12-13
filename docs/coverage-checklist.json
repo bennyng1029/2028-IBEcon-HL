@@ -591,5 +591,764 @@
       "point": "Circular flow diagram illustrating causes of inequality",
       "scope": "hl"
     }
+  ],
+  "3.1": [
+    {
+      "id": "3.1.accounts",
+      "point": "Three ways to measure GDP",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.circular",
+      "point": "Where does spending go?",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.nominal-gdp",
+      "point": "Nominal GDP from spending",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.nominal-gni",
+      "point": "Nominal GNI from net primary income",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.real",
+      "point": "Real GDP and GNI",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.per-capita",
+      "point": "Real output and income per person",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.ppp",
+      "point": "Purchasing power parity",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.cycle",
+      "point": "The business cycle",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.comparisons",
+      "point": "Output and well-being",
+      "scope": "common"
+    },
+    {
+      "id": "3.1.alternatives",
+      "point": "Alternatives to national income measures",
+      "scope": "common"
+    }
+  ],
+  "3.2": [
+    {
+      "id": "3.2.ad",
+      "point": "Aggregate demand shifts",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.spending",
+      "point": "Why planned spending changes",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.ad-shifts",
+      "point": "Aggregate demand shifts",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.sras",
+      "point": "An input-cost shock",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.sras-shifts",
+      "point": "An input-cost shock",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.as-views",
+      "point": "Two supply models",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.capacity",
+      "point": "Higher capacity",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.gaps",
+      "point": "Output gaps and equilibrium",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.equilibrium",
+      "point": "Output gaps and equilibrium",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.classical",
+      "point": "Equilibrium and competing assumptions",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.keynesian",
+      "point": "Equilibrium and competing assumptions",
+      "scope": "common"
+    },
+    {
+      "id": "3.2.assumptions",
+      "point": "Equilibrium and competing assumptions",
+      "scope": "common"
+    }
+  ],
+  "3.3": [
+    {
+      "id": "3.3.actual-potential",
+      "point": "Two kinds of growth",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.actual-ad",
+      "point": "Higher real activity",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.potential-lras",
+      "point": "Greater potential output",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.growth-rate",
+      "point": "Growth and its costs",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.growth-effects",
+      "point": "Growth and its costs",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.unemployment-rate",
+      "point": "Who counts as unemployed?",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.unemployment-types",
+      "point": "Who counts as unemployed?",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.minimum-wage",
+      "point": "A wage floor and joblessness",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.labour-demand",
+      "point": "Lower demand for labour",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.cyclical",
+      "point": "Cyclical unemployment",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.unemployment-costs",
+      "point": "Who counts as unemployed?",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.cpi-inflation",
+      "point": "Inflation and deflation",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.weighted-index",
+      "point": "Weighted price index",
+      "scope": "hl"
+    },
+    {
+      "id": "3.3.demand-pull",
+      "point": "Demand-pull inflation",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.cost-push",
+      "point": "Cost-push inflation",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.deflation",
+      "point": "Two routes to falling prices",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.price-costs",
+      "point": "Inflation and deflation",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.relative-costs",
+      "point": "When objectives conflict",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.debt",
+      "point": "Budget deficits and public debt",
+      "scope": "hl"
+    },
+    {
+      "id": "3.3.conflicts",
+      "point": "When objectives conflict",
+      "scope": "common"
+    },
+    {
+      "id": "3.3.tradeoff",
+      "point": "A short-run trade-off",
+      "scope": "hl"
+    },
+    {
+      "id": "3.3.phillips",
+      "point": "The Phillips curves",
+      "scope": "hl"
+    }
+  ],
+  "3.4": [
+    {
+      "id": "3.4.distribution",
+      "point": "Income, wealth and equity",
+      "scope": "common"
+    },
+    {
+      "id": "3.4.lorenz",
+      "point": "Who gets the income?",
+      "scope": "common"
+    },
+    {
+      "id": "3.4.quintiles",
+      "point": "Construct a Lorenz curve",
+      "scope": "hl"
+    },
+    {
+      "id": "3.4.poverty",
+      "point": "What a poverty line measures",
+      "scope": "common"
+    },
+    {
+      "id": "3.4.causes",
+      "point": "Why the gaps persist",
+      "scope": "common"
+    },
+    {
+      "id": "3.4.effects",
+      "point": "Why the gaps persist",
+      "scope": "common"
+    },
+    {
+      "id": "3.4.tax",
+      "point": "Tax design and distribution",
+      "scope": "common"
+    },
+    {
+      "id": "3.4.indirect-tax",
+      "point": "Calculate tax from a schedule",
+      "scope": "hl"
+    },
+    {
+      "id": "3.4.average-tax",
+      "point": "Calculate tax from a schedule",
+      "scope": "hl"
+    },
+    {
+      "id": "3.4.redistribution",
+      "point": "Compare redistribution tools",
+      "scope": "common"
+    }
+  ],
+  "3.5": [
+    {
+      "id": "3.5.goals",
+      "point": "How rates reach aggregate demand",
+      "scope": "common"
+    },
+    {
+      "id": "3.5.bank-money",
+      "point": "Bank money and policy instruments",
+      "scope": "hl"
+    },
+    {
+      "id": "3.5.instruments",
+      "point": "Bank money and policy instruments",
+      "scope": "hl"
+    },
+    {
+      "id": "3.5.money-market",
+      "point": "Interest in the money market",
+      "scope": "hl"
+    },
+    {
+      "id": "3.5.real-rate",
+      "point": "Nominal and real rates",
+      "scope": "common"
+    },
+    {
+      "id": "3.5.stance",
+      "point": "What does a rate change do?",
+      "scope": "common"
+    },
+    {
+      "id": "3.5.effectiveness",
+      "point": "When policy transmits poorly",
+      "scope": "common"
+    }
+  ],
+  "3.6": [
+    {
+      "id": "3.6.budget",
+      "point": "Read the public budget",
+      "scope": "common"
+    },
+    {
+      "id": "3.6.goals",
+      "point": "Read the public budget",
+      "scope": "common"
+    },
+    {
+      "id": "3.6.stance",
+      "point": "Public budgets move demand",
+      "scope": "common"
+    },
+    {
+      "id": "3.6.multiplier",
+      "point": "The Keynesian multiplier",
+      "scope": "hl"
+    },
+    {
+      "id": "3.6.injection",
+      "point": "The Keynesian multiplier",
+      "scope": "hl"
+    },
+    {
+      "id": "3.6.crowding",
+      "point": "Crowding out private investment",
+      "scope": "hl"
+    },
+    {
+      "id": "3.6.stabilizers",
+      "point": "Automatic stabilizers",
+      "scope": "hl"
+    },
+    {
+      "id": "3.6.effectiveness",
+      "point": "When fiscal action works",
+      "scope": "common"
+    }
+  ],
+  "3.7": [
+    {
+      "id": "3.7.goals",
+      "point": "What higher capacity changes",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.competition",
+      "point": "Market-based approaches",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.labour",
+      "point": "Market-based approaches",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.minimum-wage",
+      "point": "Changing a binding wage floor",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.incentives",
+      "point": "Market-based approaches",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.intervention",
+      "point": "Interventionist approaches",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.policy-overlap",
+      "point": "Demand today, capacity later",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.capacity",
+      "point": "Can the economy produce more?",
+      "scope": "common"
+    },
+    {
+      "id": "3.7.effectiveness",
+      "point": "Costs, risks and delays",
+      "scope": "common"
+    }
+  ],
+  "4.1": [
+    {
+      "id": "4.1.benefits",
+      "point": "Gains from trade",
+      "scope": "common"
+    },
+    {
+      "id": "4.1.exports",
+      "point": "Export quantity on the diagram",
+      "scope": "common"
+    },
+    {
+      "id": "4.1.imports",
+      "point": "Import quantity on the diagram",
+      "scope": "common"
+    },
+    {
+      "id": "4.1.trade-calculations",
+      "point": "Trade quantities and receipts",
+      "scope": "hl"
+    },
+    {
+      "id": "4.1.advantages",
+      "point": "Absolute and comparative advantage",
+      "scope": "hl"
+    },
+    {
+      "id": "4.1.ppc",
+      "point": "PPCs and consumption gains",
+      "scope": "hl"
+    },
+    {
+      "id": "4.1.opportunity-costs",
+      "point": "Calculate opportunity costs",
+      "scope": "hl"
+    },
+    {
+      "id": "4.1.limitations",
+      "point": "Limits of the comparative advantage model",
+      "scope": "hl"
+    }
+  ],
+  "4.2": [
+    {
+      "id": "4.2.tariff",
+      "point": "Tariff diagram and incidence",
+      "scope": "common"
+    },
+    {
+      "id": "4.2.tariff-effects",
+      "point": "Calculate tariff effects",
+      "scope": "hl"
+    },
+    {
+      "id": "4.2.quota",
+      "point": "Quota diagram and rent",
+      "scope": "common"
+    },
+    {
+      "id": "4.2.quota-effects",
+      "point": "Calculate quota effects",
+      "scope": "hl"
+    },
+    {
+      "id": "4.2.subsidy",
+      "point": "Production and export subsidy diagrams",
+      "scope": "common"
+    },
+    {
+      "id": "4.2.subsidy-effects",
+      "point": "Calculate subsidy effects",
+      "scope": "hl"
+    },
+    {
+      "id": "4.2.administration",
+      "point": "Administrative barriers",
+      "scope": "common"
+    }
+  ],
+  "4.3": [
+    {
+      "id": "4.3.protection-case",
+      "point": "Arguments for protection",
+      "scope": "common"
+    },
+    {
+      "id": "4.3.costs",
+      "point": "Costs of protection",
+      "scope": "common"
+    },
+    {
+      "id": "4.3.decision",
+      "point": "Evaluate free trade and protection",
+      "scope": "common"
+    }
+  ],
+  "4.4": [
+    {
+      "id": "4.4.agreements",
+      "point": "Bilateral, regional and multilateral agreements",
+      "scope": "common"
+    },
+    {
+      "id": "4.4.blocs",
+      "point": "Free trade area, customs union and common market",
+      "scope": "common"
+    },
+    {
+      "id": "4.4.effects",
+      "point": "Effects of integration",
+      "scope": "common"
+    },
+    {
+      "id": "4.4.creation",
+      "point": "Trade creation",
+      "scope": "hl"
+    },
+    {
+      "id": "4.4.diversion",
+      "point": "Trade diversion",
+      "scope": "hl"
+    },
+    {
+      "id": "4.4.monetary",
+      "point": "Shared currency and policy",
+      "scope": "common"
+    },
+    {
+      "id": "4.4.monetary-effects",
+      "point": "Evaluate monetary union",
+      "scope": "hl"
+    },
+    {
+      "id": "4.4.wto",
+      "point": "WTO roles and constraints",
+      "scope": "common"
+    }
+  ],
+  "4.5": [
+    {
+      "id": "4.5.floating",
+      "point": "Floating exchange-rate diagram",
+      "scope": "common"
+    },
+    {
+      "id": "4.5.conversion",
+      "point": "Convert currencies",
+      "scope": "common"
+    },
+    {
+      "id": "4.5.change",
+      "point": "Calculate exchange-rate change",
+      "scope": "common"
+    },
+    {
+      "id": "4.5.drivers",
+      "point": "Drivers of currency demand and supply",
+      "scope": "common"
+    },
+    {
+      "id": "4.5.effects",
+      "point": "Exchange-rate effects in AD/AS",
+      "scope": "common"
+    },
+    {
+      "id": "4.5.fixed",
+      "point": "Fixed exchange-rate intervention",
+      "scope": "common"
+    },
+    {
+      "id": "4.5.managed",
+      "point": "Managed exchange-rate intervention",
+      "scope": "common"
+    },
+    {
+      "id": "4.5.regimes",
+      "point": "Evaluate exchange-rate regimes",
+      "scope": "hl"
+    }
+  ],
+  "4.6": [
+    {
+      "id": "4.6.recording",
+      "point": "Credits and debits",
+      "scope": "common"
+    },
+    {
+      "id": "4.6.components",
+      "point": "Classification across accounts",
+      "scope": "common"
+    },
+    {
+      "id": "4.6.calculations",
+      "point": "Calculate balances",
+      "scope": "common"
+    },
+    {
+      "id": "4.6.interdependence",
+      "point": "Double entry and discrepancies",
+      "scope": "common"
+    },
+    {
+      "id": "4.6.current-rate",
+      "point": "Current account and exchange rate",
+      "scope": "hl"
+    },
+    {
+      "id": "4.6.financial-rate",
+      "point": "Financial flows and exchange rate",
+      "scope": "hl"
+    },
+    {
+      "id": "4.6.deficit",
+      "point": "Persistent deficit",
+      "scope": "hl"
+    },
+    {
+      "id": "4.6.correction",
+      "point": "Policies to correct deficits",
+      "scope": "hl"
+    },
+    {
+      "id": "4.6.j-curve",
+      "point": "J-curve and Marshall–Lerner condition",
+      "scope": "hl"
+    },
+    {
+      "id": "4.6.surplus",
+      "point": "Persistent surplus",
+      "scope": "hl"
+    }
+  ],
+  "4.7": [
+    {
+      "id": "4.7.meaning",
+      "point": "Intergenerational welfare",
+      "scope": "common"
+    },
+    {
+      "id": "4.7.goals",
+      "point": "Sustainable Development Goals",
+      "scope": "common"
+    },
+    {
+      "id": "4.7.poverty",
+      "point": "Poverty and sustainability",
+      "scope": "hl"
+    }
+  ],
+  "4.8": [
+    {
+      "id": "4.8.dimensions",
+      "point": "Well-being dimensions",
+      "scope": "common"
+    },
+    {
+      "id": "4.8.single",
+      "point": "Single development indicators",
+      "scope": "common"
+    },
+    {
+      "id": "4.8.composite",
+      "point": "Composite development indicators",
+      "scope": "common"
+    },
+    {
+      "id": "4.8.measurement",
+      "point": "Evaluate measurement",
+      "scope": "common"
+    },
+    {
+      "id": "4.8.growth-link",
+      "point": "Growth and development link",
+      "scope": "common"
+    }
+  ],
+  "4.9": [
+    {
+      "id": "4.9.trap",
+      "point": "Poverty trap diagram",
+      "scope": "common"
+    },
+    {
+      "id": "4.9.economic",
+      "point": "Economic barriers",
+      "scope": "common"
+    },
+    {
+      "id": "4.9.institutions",
+      "point": "Institutional barriers",
+      "scope": "common"
+    },
+    {
+      "id": "4.9.significance",
+      "point": "Evaluate relative significance",
+      "scope": "common"
+    }
+  ],
+  "4.10": [
+    {
+      "id": "4.10.trade",
+      "point": "Trade strategies",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.structure",
+      "point": "Diversification and social enterprises",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.market",
+      "point": "Market-based strategies",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.intervention",
+      "point": "Interventionist strategies",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.fdi",
+      "point": "Inward FDI",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.aid",
+      "point": "Aid, relief and NGOs",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.multilateral",
+      "point": "World Bank and IMF",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.institutions",
+      "point": "Inclusive institutions",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.apply-diagrams",
+      "point": "Apply a PPC to a development strategy",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.evidence",
+      "point": "Evaluate strategies using evidence",
+      "scope": "common"
+    },
+    {
+      "id": "4.10.sdg-progress",
+      "point": "Compare SDG progress in real countries",
+      "scope": "common"
+    }
   ]
 }

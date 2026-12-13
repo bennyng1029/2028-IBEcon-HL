@@ -1,6 +1,7 @@
 (function(){
  'use strict';
  const lessons=globalThis.ECON_LESSONS, translations=globalThis.ECON_TRANSLATIONS, models=globalThis.ECON_MODELS, dictionaries=globalThis.ECON_UI;
+ const visuals={'2.11':globalThis.ECON_UNIT_2_SUPPLEMENT,...globalThis.ECON_LEGACY_VISUALS,...globalThis.ECON_UNIT_3?.visuals,...globalThis.ECON_UNIT_4?.visuals};
  let locale='en', completed={}, storage=true, resetFailed=false;
  try { const saved=JSON.parse(localStorage.getItem('econ-progress')||'{}'); if(saved&&typeof saved==='object'&&!Array.isArray(saved)) completed=saved; } catch(e){storage=false;}
  const $=id=>document.getElementById(id), main=$('main');
@@ -17,12 +18,28 @@
  function shell(){document.documentElement.lang=locale; $('language').value=locale;$('language-label').textContent=t('language');$('skip').textContent=t('skip');$('nav').setAttribute('aria-label',t('map'));$('nav').replaceChildren(...['home','map','glossary','coverage','search'].map(k=>link(t(k),k)));$('footer').replaceChildren();add($('footer'),'p',t('notice'));const a=link(t('guide'),'');a.href='https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/hl-economics-en.pdf';$('footer').append(a,document.createTextNode(' · '));const b=link(t('sourceLink'),'');b.href='docs/research/source-validation.md';$('footer').append(b);}
  function unitName(n){return t(['','unitOne','unitTwo','unitThree','unitFour'][n]);}
  function lessonCard(parent,l){const c=add(parent,'article',undefined,'card');add(c,'span',l.scope==='hl'?t('hl'):t('common'),'tag '+(l.scope==='hl'?'hl':''));add(c,'h3').append(link(l.id+' · '+l.title,'lesson/'+l.id));add(c,'p',l.summary);if(completed[l.id])add(c,'small',t('completed'));}
- function map(parent){for(let u=1;u<=4;u++){add(parent,'h2',t('unit')+' '+u+' · '+unitName(u));if(u>2){add(parent,'p',t('forthcoming'),'tag');continue;}const g=add(parent,'div',undefined,'grid');lessons.filter(l=>l.unit===u).forEach(l=>lessonCard(g,lesson(l)));}}
+ function map(parent){for(let u=1;u<=4;u++){add(parent,'h2',t('unit')+' '+u+' · '+unitName(u));const g=add(parent,'div',undefined,'grid');lessons.filter(l=>l.unit===u).forEach(l=>lessonCard(g,lesson(l)));}}
  function progress(parent){const count=lessons.filter(l=>completed[l.id]).length;add(parent,'p',t('progress')+': '+count+' / '+lessons.length);const p=add(parent,'progress');p.max=lessons.length;p.value=count;p.setAttribute('aria-label',t('progress'));if(!storage)add(parent,'p',t('storageOff'));if(resetFailed)add(parent,'p',t('resetFailed'));button(parent,t('resetProgress'),()=>{completed={};save();resetFailed=!storage;render();});}
  function home(){add(main,'p','ECONOMICS HL','eyebrow');add(main,'h1',t('title'));add(main,'p',t('intro'),'lead');const a=link(t('start'),'lesson/1.1');a.className='tag';main.append(a);const p=add(main,'section',undefined,'panel');progress(p);add(main,'h2',t('map'));map(main);}
  function search(){add(main,'h1',t('search'));const input=add(main,'input');input.type='search';input.placeholder=t('searchPlaceholder');input.setAttribute('aria-label',t('search'));const results=add(main,'div');function update(){results.replaceChildren();const q=input.value.trim().toLocaleLowerCase();const found=lessons.map(lesson).filter(l=>[l.title,l.summary,...l.terms.flatMap(x=>[x.term,x.definition])].join(' ').toLocaleLowerCase().includes(q));add(results,'h2',t('searchResults')+' · '+found.length);if(!found.length)add(results,'p',t('noResults'));const g=add(results,'div',undefined,'grid');found.forEach(l=>lessonCard(g,l));}input.addEventListener('input',update);update();}
  function glossary(){add(main,'h1',t('glossary'));const seen=new Set();for(const base of lessons){for(const term of lesson(base).terms){if(seen.has(term.term))continue;seen.add(term.term);const d=add(main,'div',undefined,'panel');add(d,'h2',term.term);add(d,'p',term.definition);d.append(link(base.id,'lesson/'+base.id));}}}
- function coverage(){add(main,'h1',t('coverage'));add(main,'p',t('coverageIntro'));for(const base of lessons){const l=lesson(base);add(main,'h2').append(link(l.id+' · '+l.title,'lesson/'+l.id));const table=add(main,'table',undefined,'coverage');const head=add(table,'tr');['point','status','evidence'].forEach(k=>add(head,'th',t(k)));for(const c of l.coverage){const row=add(table,'tr');add(row,'td',c.id+' · '+c.point);add(row,'td',t(c.status));const evidence=add(row,'td'),diagram=c.status==='taught'&&(l.diagrams||[]).find(d=>'diagram:'+d.id===c.evidence);if(diagram)evidence.append(link(diagram.title,'lesson/'+l.id+'/diagram/'+diagram.id));else evidence.textContent=c.status==='omitted'?(c.omissionExplanation||c.evidence):c.evidence;}}}
+ function coverage(){
+ add(main,'h1',t('coverage'));add(main,'p',t('coverageIntro'));
+ for(const base of lessons){
+ const l=lesson(base),route='lesson/'+l.id;
+ add(main,'h2').append(link(l.id+' · '+l.title,route));
+ const table=add(main,'table',undefined,'coverage'),head=add(table,'tr');['point','status','evidence'].forEach(k=>add(head,'th',t(k)));
+ for(const c of l.coverage){
+ const row=add(table,'tr');add(row,'td',c.id+' · '+c.point);add(row,'td',t(c.status));const evidence=add(row,'td');
+ const diagram=l.diagrams.find(d=>'diagram:'+d.id===c.evidence);
+ const visual=(visuals[l.id]||[]).find(v=>'visual:'+v.id===c.evidence);
+ if(c.status==='omitted')evidence.textContent=c.omissionExplanation||c.evidence;
+ else if(diagram)evidence.append(link(diagram.title,route+'/diagram/'+diagram.id));
+ else if(visual)evidence.append(link(visual.copy[locale].title,route+'/visual/'+visual.id));
+ else evidence.textContent=c.evidence;
+ }
+ }
+ }
  function svgGraph(parent,kind,values,type,guidedView){
  if(guidedView){
  const v=guidedView,ns='http://www.w3.org/2000/svg',roles=v.comparison?['initial','final']:['drawing'];
@@ -30,7 +47,8 @@
  for(const role of roles)for(const panel of v.geometry.panels){
  const visible=layer=>layer==='base'||(role!=='initial'&&v.visibleLayers.includes(layer));
  const figure=add(group,'figure',undefined,'guided-figure');
- add(figure,'figcaption',v.title+' · '+(role==='initial'?t('diagramInitial'):role==='final'?t('diagramFinal'):t('diagramDrawing'))+' · '+v.labels[panel.key]);
+ const phase=role==='initial'?t('diagramInitial'):role==='final'?t('diagramFinal'):t('diagramDrawing');
+ if(!v.static||v.geometry.panels.length>1)add(figure,'figcaption',v.static?v.labels[panel.key]:v.title+' · '+phase+' · '+v.labels[panel.key]);
  add(figure,'p',t('diagramScroll'),'diagram-scroll-hint');const scroll=add(figure,'div',undefined,'diagram-scroll');scroll.tabIndex=0;scroll.setAttribute('aria-label',t('diagramScroll'));
  const svg=document.createElementNS(ns,'svg');scroll.append(svg);svg.setAttribute('viewBox','0 0 800 560');svg.setAttribute('role','img');svg.classList.add('guided-svg');
  const prefix=('diagram-'+v.id+'-'+v.scenario+'-'+panel.key+'-'+role).replace(/[^a-zA-Z0-9_-]/g,'-');
@@ -67,7 +85,7 @@
  if(Math.hypot(chosen.dx,chosen.dy)>20){const line=el('line',{'data-annotation-leader':a.key,class:'annotation-leader',x1:a.x,y1:a.y,x2:a.x+chosen.dx,y2:a.y+chosen.dy-5,stroke:'#62438a','stroke-width':1});svg.insertBefore(line,label);}
  el('title',{},v.labels[a.key],label);
  }
- add(figure,'p',description,'diagram-description');
+ if(!v.static)add(figure,'p',description,'diagram-description');
  }return;
  }
 
@@ -108,12 +126,143 @@
  }
  select.addEventListener('change',reset);reset();
  }
- function model(parent,l){const box=add(parent,'section',undefined,'panel');add(box,'p',t('model'),'eyebrow');add(box,'h2',t(l.model));add(box,'p',l.modelPrompt);add(box,'p',t('predict'));add(box,'p',label('assumption',l.modelAssumption));add(box,'p',label('limitation',l.modelLimitation));add(box,'p',t('modelNote'),'muted');if(l.model==='none'){add(box,'p',t('noModel'));return;}
- const configs={ppc:[['outputX',0,10,4],['outputY',0,10,3]],market:[['shift',-4,4,0],['selectedPrice',0,10,5]],ped:[['initialQ',0,20,10],['finalQ',0,20,8],['initialP',0,20,10],['finalP',0,20,12]],policy:[['policyValue',0,10,2]],externality:[['externalCost',0,10,2]],firm:[['quantity',0,20,4],['price',0,20,3],['variableCost',0,20,2],['fixedCost',0,20,5]]};const layout=add(box,'div',undefined,'model-grid'),controls=add(layout,'div'),display=add(layout,'div');let type='tax';if(l.model==='policy'){const lab=add(controls,'label',t('policyType')+' ','control'),sel=add(lab,'select');['tax','subsidy','ceiling','floor'].forEach(v=>{const o=add(sel,'option',t(v));o.value=v;});sel.addEventListener('change',()=>{type=sel.value;update();});}
- const inputs=configs[l.model].map(([key,min,max,initial])=>{const lab=add(controls,'label',undefined,'control');add(lab,'span',t(key)+' ('+t('units')+')');const input=add(lab,'input');input.type='range';input.min=min;input.max=max;input.step='1';input.value=initial;const output=add(lab,'output',String(initial));input.addEventListener('input',()=>{output.value=input.value;update();});return {input,output,initial};});button(controls,t('resetModel'),()=>{inputs.forEach(x=>{x.input.value=x.initial;x.output.value=x.initial;});const sel=controls.querySelector('select');if(sel)sel.value=type='tax';update();});function update(){const v=inputs.map(x=>Number(x.input.value));const result=l.model==='policy'?models.policy(type,v[0]):models[l.model](...v);display.replaceChildren();svgGraph(display,l.model,result,type);const fields={ppc:()=>[['frontier',result.frontier],['opportunityCost',result.cost],[result.feasible?'feasible':'infeasible','']],market:()=>[['equilibrium',result.price+' / '+result.quantity],['demandAt',result.demandAtPrice]],ped:()=>[['elasticity',result.elasticity===null?t('undefined'):result.elasticity.toFixed(2)],['initialRevenue',result.p0*result.q0],['finalRevenue',result.p1*result.q1]],policy:()=>[['buyerPrice',result.buyer],['sellerPrice',result.seller],['quantity',result.quantity],...(type==='floor'||type==='ceiling'?[[result.binding?'binding':'nonbinding','']]:[])],externality:()=>[['marketQuantity',result.market],['socialQuantity',result.social],['gap',result.gap],['welfareLoss',result.loss]],firm:()=>[['revenue',result.revenue],['cost',result.cost],['profit',result.profit]]};for(const [k,val] of fields[l.model]())add(display,'p',val===''?t(k):label(k,val));}update();}
- function lessonPage(base){const l=lesson(base),idx=lessons.indexOf(base);const layout=add(main,'div',undefined,'lesson-layout'),side=add(layout,'aside',undefined,'sidebar panel'),content=add(layout,'article');const menu=add(side,'details',undefined,'lesson-menu');menu.open=window.matchMedia('(min-width:701px)').matches;add(menu,'summary',t('map'));lessons.forEach(x=>menu.append(link(x.id+' · '+lesson(x).title,'lesson/'+x.id)));add(content,'p',t('unit')+' '+l.unit+' / '+l.id,'eyebrow');add(content,'h1',l.title);add(content,'span',t(l.scope==='hl'?'hl':'common'),'tag '+(l.scope==='hl'?'hl':''));add(content,'p',label('question',l.question),'lead');for(const s of l.sections){const section=add(content,'section');add(section,'h2',s.heading);if(s.scope==='hl')add(section,'span',t('hl'),'tag hl');s.body.forEach(p=>add(section,'p',p));add(section,'p',label('limitation',s.limitation),'muted');}model(content,l);(l.diagrams||[]).forEach(d=>guidedStudio(content,d));const w=add(content,'section',undefined,'panel');add(w,'h2',t('worked'));add(w,'p',l.worked.prompt);const ol=add(w,'ol');l.worked.steps.forEach(x=>add(ol,'li',x));add(w,'p',label('conclusion',l.worked.conclusion));const q=add(content,'section',undefined,'panel lesson-quiz');add(q,'h2',t('quiz'));if(l.quiz.scope==='hl')add(q,'span',t('hl'),'tag hl');add(q,'p',l.quiz.question);l.quiz.options.forEach((o,i)=>{const lab=add(q,'label',undefined,'quiz-option'),r=add(lab,'input');r.type='radio';r.name='quiz';r.value=i;lab.append(document.createTextNode(' '+o));});const feedback=add(q,'p',undefined,'feedback');feedback.setAttribute('aria-live','polite');button(q,t('check'),()=>{const selected=q.querySelector('input:checked');feedback.textContent=selected?(Number(selected.value)===l.quiz.answer?t('correct'):t('incorrect'))+' · '+l.quiz.feedback[Number(selected.value)]:t('answerRequired');});const c=add(content,'section',undefined,'panel');add(c,'h2',t('challenge'));add(c,'p',t('original'));if(l.challenge.scope==='hl')add(c,'span',t('hl'),'tag hl');add(c,'p',l.challenge.command+' · '+l.challenge.marks);add(c,'p',l.challenge.prompt);for(const [key,value] of [['hint',l.challenge.hint],['answer',l.challenge.modelAnswer],['rubric',l.challenge.rubric.join(' · ')]]){const d=add(c,'details');add(d,'summary',t(key));add(d,'p',value);}button(content,completed[l.id]?t('completed'):t('complete'),()=>{completed[l.id]=true;save();render();},'primary');const nav=add(content,'div',undefined,'actions');if(idx>0)nav.append(link('← '+t('previous')+' · '+lessons[idx-1].id,'lesson/'+lessons[idx-1].id));if(idx<lessons.length-1)nav.append(link(t('next')+' · '+lessons[idx+1].id+' →','lesson/'+lessons[idx+1].id));}
- function routeFocus(){const target=[...main.querySelectorAll('.guided-studio')].find(d=>d.dataset.objective===main.dataset.diagram);if(target){target.open=true;target.querySelector('summary').focus();target.scrollIntoView({block:'start'});}else main.focus();}
- function render(){delete main.dataset.diagram;shell();main.replaceChildren();let hash;try{hash=decodeURIComponent(location.hash.slice(1));}catch(e){hash='home';}if(hash.startsWith('lesson/')){const parts=hash.split('/'),found=lessons.find(l=>l.id===parts[1]),diagram=found&&(found.diagrams||[]).find(d=>d.id===parts[3]);if(found&&(parts.length===2||(parts.length===4&&parts[2]==='diagram'&&diagram))){lessonPage(found);if(diagram){main.dataset.diagram=diagram.id;const target=[...main.querySelectorAll('.guided-studio')].find(d=>d.dataset.objective===diagram.id);target.open=true;}return;}hash='home';}if(hash==='map'){add(main,'h1',t('map'));map(main);}else if(hash==='glossary')glossary();else if(hash==='coverage')coverage();else if(hash==='search')search();else home();}
+ function model(parent,l){const box=add(parent,'section',undefined,'panel lesson-calculator');add(box,'h2',t(l.model));add(box,'p',l.modelPrompt);
+
+ const configs={ppc:[['outputX',0,10,4],['outputY',0,10,3]],market:[['shift',-4,4,0],['selectedPrice',0,10,5]],ped:[['initialQ',0,20,10],['finalQ',0,20,8],['initialP',0,20,10],['finalP',0,20,12]],policy:[['policyValue',0,10,2]],externality:[['externalCost',0,10,2]],firm:[['quantity',0,20,4],['price',0,20,3],['variableCost',0,20,2],['fixedCost',0,20,5]]};const layout=add(box,'div',undefined,'model-grid'),display=add(layout,'div'),controls=add(layout,'div');add(controls,'p',t('predict'));let type='tax';if(l.model==='policy'){const lab=add(controls,'label',t('policyType')+' ','control'),sel=add(lab,'select');['tax','subsidy','ceiling','floor'].forEach(v=>{const o=add(sel,'option',t(v));o.value=v;});sel.addEventListener('change',()=>{type=sel.value;update();});}
+ const inputs=configs[l.model].map(([key,min,max,initial])=>{const lab=add(controls,'label',undefined,'control');add(lab,'span',t(key)+' ('+t('units')+')');const input=add(lab,'input');input.type='range';input.min=min;input.max=max;input.step='1';input.value=initial;const output=add(lab,'output',String(initial));input.addEventListener('input',()=>{output.value=input.value;update();});return {input,output,initial};});button(controls,t('resetModel'),()=>{inputs.forEach(x=>{x.input.value=x.initial;x.output.value=x.initial;});const sel=controls.querySelector('select');if(sel)sel.value=type='tax';update();});function update(){const v=inputs.map(x=>Number(x.input.value));const result=l.model==='policy'?models.policy(type,v[0]):models[l.model](...v);display.replaceChildren();svgGraph(display,l.model,result,type);const fields={ppc:()=>[['frontier',result.frontier],['opportunityCost',result.cost],[result.feasible?'feasible':'infeasible','']],market:()=>[['equilibrium',result.price+' / '+result.quantity],['demandAt',result.demandAtPrice]],ped:()=>[['elasticity',result.elasticity===null?t('undefined'):result.elasticity.toFixed(2)],['initialRevenue',result.p0*result.q0],['finalRevenue',result.p1*result.q1]],policy:()=>[['buyerPrice',result.buyer],['sellerPrice',result.seller],['quantity',result.quantity],...(type==='floor'||type==='ceiling'?[[result.binding?'binding':'nonbinding','']]:[])],externality:()=>[['marketQuantity',result.market],['socialQuantity',result.social],['gap',result.gap],['welfareLoss',result.loss]],firm:()=>[['revenue',result.revenue],['cost',result.cost],['profit',result.profit]]};for(const [k,val] of fields[l.model]())add(display,'p',val===''?t(k):label(k,val));}update();
+ const notes=add(box,'details',undefined,'calculator-notes');add(notes,'summary',t('modelDetails'));add(notes,'p',label('assumption',l.modelAssumption));add(notes,'p',label('limitation',l.modelLimitation));add(notes,'p',t('modelNote'),'muted');
+ }
+ function staticPlot(parent,visual){
+ svgGraph(parent,null,null,null,{...visual,comparison:false,static:true});
+ }
+ function lessonVisual(parent,lessonId,figure){
+ const copy=figure.copy[locale];
+ const card=add(parent,'section',undefined,'panel lesson-visual');
+ card.dataset.visual=figure.id;card.tabIndex=-1;card.setAttribute('aria-label',copy.title);
+ add(card,'h2',copy.title);
+ if(figure.scope==='hl')add(card,'span',t('hl'),'tag hl');
+ add(card,'p',copy.caption,'visual-caption');
+ if(figure.panels){
+ staticPlot(card,{id:lessonId+'-visual-'+figure.id,scenario:'preview',title:copy.title,baseDescription:copy.caption,
+ labels:copy.labels,geometry:{panels:figure.panels,layers:[]},visibleLayers:[],layerDescriptions:{}});
+ return;
+ }
+ const scroll=add(card,'div',undefined,'visual-table-scroll');
+ scroll.tabIndex=0;scroll.setAttribute('aria-label',copy.title);
+ const table=add(scroll,'table',undefined,'visual-table');
+ const [head,...rows]=figure.rows,headers=add(add(table,'thead'),'tr');
+ head.forEach(key=>{add(headers,'th',copy.labels[key]).scope='col';});
+ const body=add(table,'tbody');
+ for(const row of rows){const tr=add(body,'tr');row.forEach((key,i)=>{const cell=add(tr,i?'td':'th',copy.labels[key]);if(!i)cell.scope='row';});}
+ }
+ function workedExample(parent,worked,sequence){
+ const box=add(parent,sequence?'section':'details',undefined,'panel '+(sequence?'visual-sequence':'lesson-worked'));
+ add(box,sequence?'h2':'summary',t('worked'));add(box,'p',worked.prompt);
+ const steps=add(box,'ol');worked.steps.forEach(step=>add(steps,'li',step));
+ add(box,'p',label('conclusion',worked.conclusion));
+ }
+ function writtenChallenge(parent,lesson){
+ const original=lesson.challenge;
+ const localized=globalThis.ECON_CHALLENGE_TRANSLATIONS?.[locale]?.[lesson.id];
+ const panel=add(parent,'section',undefined,'panel lesson-challenge');
+ add(panel,'h2',t('challenge'));add(panel,'p',t('original'));
+ if(original.scope==='hl')add(panel,'span',t('hl'),'tag hl');
+ const command=add(panel,'p',original.command+' · '+original.marks);command.lang='en';
+ add(panel,'p',localized?.prompt??original.prompt).lang=localized?locale:'en';
+ if(localized){
+ const details=add(panel,'details');
+ add(details,'summary',t('englishQuestion'));
+ add(details,'p',original.prompt).lang='en';
+ }
+ for(const [key,field] of [['hint','hint'],['answer','modelAnswer'],['rubric','rubric']]){
+ const details=add(panel,'details');add(details,'summary',t(key));
+ const translation=localized?.[field];
+ const text=translation??original[field];
+ if(field==='rubric'){
+ const list=add(details,'ul');
+ text.forEach(item=>add(list,'li',item));
+ }else add(details,'p',text);
+ if(translation){
+ const english=add(details,'details');add(english,'summary',t('englishVersion'));
+ if(field==='rubric'){
+ const list=add(english,'ul');list.lang='en';
+ original.rubric.forEach(item=>add(list,'li',item));
+ }else add(english,'p',original[field]).lang='en';
+ }
+ }
+ }
+ function lessonPage(base,target){
+ const l=lesson(base),idx=lessons.indexOf(base),figures=visuals[l.id]||[];
+ const layout=add(main,'div',undefined,'lesson-layout'),side=add(layout,'aside',undefined,'sidebar panel'),content=add(layout,'article');
+ const menu=add(side,'details',undefined,'lesson-menu');menu.open=window.matchMedia('(min-width:701px)').matches;
+ add(menu,'summary',t('map'));
+ for(const x of lessons)menu.append(link(x.id+' · '+(translations[locale]?.[x.id]?.title||x.title),'lesson/'+x.id));
+ add(content,'p',t('unit')+' '+l.unit+' / '+l.id,'eyebrow');add(content,'h1',l.title);
+ add(content,'span',t(l.scope==='hl'?'hl':'common'),'tag '+(l.scope==='hl'?'hl':''));
+ add(content,'p',l.question,'lead');
+ const lead=add(content,'div',undefined,'lesson-visual-lead');
+ const openingFigure=l.id==='2.11'?undefined:figures[0];
+ const supplementary=openingFigure?figures.slice(1):figures;
+ const calculatorLead=!figures.length&&l.model!=='none'&&!['2.2','2.6','2.11'].includes(l.id);
+ const diagram=l.diagrams[0];
+ const workedLead=!figures.length&&!calculatorLead&&!diagram;
+ if(openingFigure)lessonVisual(lead,l.id,openingFigure);
+ else if(calculatorLead)model(lead,l);
+ else if(diagram){
+ const scenario=diagram.scenarios[0],geometry=models.guided(diagram.id,scenario.key),preview=add(lead,'section',undefined,'panel lesson-visual');
+ add(preview,'h2',diagram.title);add(preview,'p',scenario.comparison,'visual-caption');
+ staticPlot(preview,{geometry,labels:scenario.labels,id:diagram.id+'-preview',scenario:scenario.key,title:diagram.title,baseDescription:scenario.comparison,
+ layerDescriptions:Object.fromEntries(scenario.construction.map(step=>[step.key,step.description])),visibleLayers:geometry.layers});
+ }
+ else workedExample(lead,l.worked,true);
+ const details=add(content,'details',undefined,'panel lesson-detail');add(details,'summary',t('lessonDetails'));
+ for(const s of l.sections){
+ const section=add(details,'section');add(section,'h2',s.heading);
+ if(s.scope==='hl')add(section,'span',t('hl'),'tag hl');s.body.forEach(p=>add(section,'p',p));
+ add(section,'p',label('limitation',s.limitation),'muted');
+ }
+ if(supplementary.length){
+ const gallery=add(content,'details',undefined,'panel lesson-visual-gallery');add(gallery,'summary',t('moreVisuals'));
+ const load=()=>{if(gallery.children.length===1)supplementary.forEach(figure=>lessonVisual(gallery,l.id,figure));};
+ gallery.addEventListener('toggle',()=>{if(gallery.open)load();});
+ if(target?.kind==='visual'&&target.id!==openingFigure?.id){gallery.open=true;load();}
+ }
+ if(l.model!=='none'&&!calculatorLead)model(content,l);
+ for(const d of l.diagrams)guidedStudio(content,d);
+ if(!workedLead)workedExample(content,l.worked,false);
+ const q=add(content,'section',undefined,'panel lesson-quiz');add(q,'h2',t('quiz'));if(l.quiz.scope==='hl')add(q,'span',t('hl'),'tag hl');add(q,'p',l.quiz.question);l.quiz.options.forEach((o,i)=>{const lab=add(q,'label',undefined,'quiz-option'),r=add(lab,'input');r.type='radio';r.name='quiz';r.value=i;lab.append(document.createTextNode(' '+o));});const feedback=add(q,'p',undefined,'feedback');feedback.setAttribute('aria-live','polite');button(q,t('check'),()=>{const selected=q.querySelector('input:checked');feedback.textContent=selected?(Number(selected.value)===l.quiz.answer?t('correct'):t('incorrect'))+' · '+l.quiz.feedback[Number(selected.value)]:t('answerRequired');});writtenChallenge(content,l);
+ button(content,completed[l.id]?t('completed'):t('complete'),()=>{completed[l.id]=true;save();render();},'primary');const nav=add(content,'div',undefined,'actions');if(idx>0)nav.append(link('← '+t('previous')+' · '+lessons[idx-1].id,'lesson/'+lessons[idx-1].id));if(idx<lessons.length-1)nav.append(link(t('next')+' · '+lessons[idx+1].id+' →','lesson/'+lessons[idx+1].id));}
+ function routeTarget(){
+ const kind=main.dataset.targetKind, id=main.dataset.targetId;
+ if(kind==='diagram'){
+ const studio=[...main.querySelectorAll('.guided-studio')].find(d=>d.dataset.objective===id);
+ if(studio){studio.open=true;return studio.querySelector('summary');}
+ }
+ if(kind==='visual')return [...main.querySelectorAll('[data-visual]')].find(v=>v.dataset.visual===id);
+ }
+ function routeFocus(){
+ const target=routeTarget();
+ (target||main).focus({preventScroll:true});
+ if(target)target.scrollIntoView({block:'start'});
+ else window.scrollTo(0,0);
+ }
+ function render(){
+ delete main.dataset.targetKind;delete main.dataset.targetId;
+ shell();main.replaceChildren();let hash;
+ try{hash=decodeURIComponent(location.hash.slice(1));}catch(e){hash='home';}
+ if(hash.startsWith('lesson/')){
+ const [,id,kind,targetId,...extra]=hash.split('/'),found=lessons.find(l=>l.id===id);
+ const targets=found&&(kind==='diagram'?found.diagrams:kind==='visual'?visuals[found.id]:null);
+ const target=targets?.find(item=>item.id===targetId);
+ if(found&&(kind===undefined||(!extra.length&&target))){
+ if(target){main.dataset.targetKind=kind;main.dataset.targetId=targetId;}
+ lessonPage(found,target?{kind,id:targetId}:null);
+ routeTarget();return;
+ }
+ hash='home';
+ }
+ if(hash==='map'){add(main,'h1',t('map'));map(main);}else if(hash==='glossary')glossary();else if(hash==='coverage')coverage();else if(hash==='search')search();else home();
+ }
  const languageStatus=add(document.body,'p','','locale-reset-notice');languageStatus.setAttribute('role','status');languageStatus.setAttribute('aria-live','polite');
- $('language').addEventListener('change',e=>{locale=e.target.value;render();languageStatus.textContent=t('diagramResetNotice');});$('skip').addEventListener('click',e=>{e.preventDefault();main.focus();});window.addEventListener('hashchange',()=>{render();routeFocus();});render();if(main.dataset.diagram)routeFocus();
+ $('language').addEventListener('change',e=>{locale=e.target.value;render();languageStatus.textContent=t('diagramResetNotice');});$('skip').addEventListener('click',e=>{e.preventDefault();main.focus();});window.addEventListener('hashchange',()=>{render();routeFocus();});render();if(main.dataset.targetKind)routeFocus();
 })();

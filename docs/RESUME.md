@@ -1,7 +1,5 @@
 # Resume checkpoint
 
-The approved Unit 1–2 guided-diagram wave is implemented and independently verified; both final review cycles approve. Read docs/diagram-closeout.md and docs/diagram-progress.md. Do not restart completed implementation or repeat accepted checks without a new concern.
+The four-unit visual-first wave is implemented. See the [four-unit closeout](four-unit-closeout.md) for scope, sources, browser checks and review evidence.
 
-Graphify refresh, closeout consistency and final syntax/Node/whitespace checks passed. The release is ready for the explicitly authorized commit and push to origin/main. Check git status/log first: if this checkpoint is committed on origin/main, integration is complete.
-
-The frozen 40 diagram objectives are covered in four locales across 67 scenarios. The bounded inventory has 101 taught points, 12 summaries and no omitted entries. Separately identified external audit items remain outside this approved scope; see closeout limitations.
+The site opens from `index.html`. The [guide ledger](four-unit-guide-ledger.md) maps 145 Unit 3 and 4 objectives to teaching evidence. Key contracts and acceptance checks are in the [implementation plan](superpowers/plans/2026-12-12-four-units.md). The preceding guided-diagram wave is documented in the [diagram closeout](diagram-closeout.md).
